@@ -1,11 +1,11 @@
 """Uniform 2:3 (420x630) Pegasus cover art generator and disk cache."""
 from __future__ import annotations
 
-from functools import lru_cache
 import json
 import os
-from pathlib import Path
 import sys
+from functools import lru_cache
+from pathlib import Path
 
 from moondock.config import atomic_write_text
 

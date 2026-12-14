@@ -4,10 +4,10 @@ from __future__ import annotations
 import hashlib
 import json
 import os
-from pathlib import Path
 import struct
 import tempfile
 import zlib
+from pathlib import Path
 
 
 def prepare_3ds(path: Path, dest: Path) -> Path | None:
@@ -133,7 +133,8 @@ def prepare_gcz(path: Path, directory: Path, game_id: str) -> Path | None:
                     start = point & mask
                     end = offsets[idx + 1] & mask if idx + 1 < count else packed
                     length = end - start
-                    if not (0 < length <= block_size + 128) or source.tell() != min(base + start, info.st_size):
+                    expected_pos = min(base + start, info.st_size)
+                    if not (0 < length <= block_size + 128) or source.tell() != expected_pos:
                         raise ValueError(f"Invalid GCZ offset at block {idx}")
 
                     key = (length, checksums[idx], point >> 63)

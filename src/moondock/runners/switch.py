@@ -5,11 +5,11 @@ import configparser
 import ctypes as C
 import json
 import os
-from pathlib import Path
 import re
 import subprocess
 import sys
 import tempfile
+from pathlib import Path
 
 from moondock.config import MoonDockPaths
 from moondock.runners.controls import watch_game
@@ -140,7 +140,8 @@ def build_eden_bindings(guid: str, mapping: dict[str, str]):
             inv_y = "-" if y_match[2] else "+"
             yield (
                 f"player_0_{key}",
-                f"{base},axis_x:{x_match[1]},axis_y:{y_match[1]},offset_x:0,offset_y:0,invert_x:{inv_x},invert_y:{inv_y}",
+                f"{base},axis_x:{x_match[1]},axis_y:{y_match[1]},"
+                f"offset_x:0,offset_y:0,invert_x:{inv_x},invert_y:{inv_y}",
             )
 
 
@@ -158,7 +159,10 @@ def load_switch_profile(directory: Path, game: str) -> tuple[dict[str, str], dic
             remap, video = data.get("buttons", {}), data.get("graphics", {})
             if not isinstance(remap, dict) or not isinstance(video, dict):
                 raise ValueError("buttons and graphics must be objects")
-            if any(k not in BUTTON_NAMES or not isinstance(v, str) or v not in BUTTON_NAMES for k, v in remap.items()):
+            if any(
+                k not in BUTTON_NAMES or not isinstance(v, str) or v not in BUTTON_NAMES
+                for k, v in remap.items()
+            ):
                 raise ValueError("unknown button")
             selected = {}
             for key, value in video.items():
@@ -232,7 +236,9 @@ def launch_switch(
 
     device = detect_attached_gamepad()
     remap, graphics = load_switch_profile(paths.switch_profiles, game_id or rom.stem)
-    is_tmnt = any(token in rom.name.lower() for token in ("0100bb8017f24000", "shredder")) or "施莱德" in rom.name
+    is_tmnt = (
+        any(token in rom.name.lower() for token in ("0100bb8017f24000", "shredder")) or "施莱德" in rom.name
+    )
 
     config = Path(env.get("XDG_CONFIG_HOME", str(paths.home / ".config"))) / "eden"
     config.mkdir(parents=True, exist_ok=True)
@@ -279,7 +285,8 @@ def launch_switch(
         with (scoped / "sdl2-config.ini").open("w", encoding="utf-8") as out:
             ini.write(out, space_around_delimiters=False)
 
-        if any(s in rom.name.lower() for s in ("01007ef00011e000", "breath of the wild", "旷野之息", "荒野之息")):
+        botw_tokens = ("01007ef00011e000", "breath of the wild", "旷野之息", "荒野之息")
+        if any(s in rom.name.lower() for s in botw_tokens):
             game_args = _zelda_qt_args(executable, rom, env, config, scoped, ini, graphics)
         else:
             game_args = [str(executable), f"--config={scoped / 'sdl2-config.ini'}", "-f", "-g", str(rom)]

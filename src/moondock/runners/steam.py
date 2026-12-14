@@ -4,12 +4,12 @@ from __future__ import annotations
 import base64
 import json
 import os
-from pathlib import Path
 import re
 import stat
 import subprocess
 import sys
 import time
+from pathlib import Path
 
 from moondock.config import MoonDockPaths
 

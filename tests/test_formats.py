@@ -1,11 +1,11 @@
 """Unit tests for moondock.runners.formats (Wii GCZ & 3DS NCCH validation)."""
 from __future__ import annotations
 
-from pathlib import Path
 import struct
 import tempfile
 import unittest
 import zlib
+from pathlib import Path
 
 from moondock.runners.formats import prepare_3ds, prepare_gcz
 

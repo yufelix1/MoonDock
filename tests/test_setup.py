@@ -2,9 +2,9 @@
 from __future__ import annotations
 
 import os
-from pathlib import Path
 import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 from moondock.config import MoonDockPaths
@@ -33,7 +33,8 @@ class SetupTests(unittest.TestCase):
             )
             initialize_user_defaults(paths)
 
-            self.assertIn('user_language = "12"', (paths.home / ".config/retroarch/retroarch.cfg").read_text())
+            retroarch_cfg = (paths.home / ".config/retroarch/retroarch.cfg").read_text()
+            self.assertIn('user_language = "12"', retroarch_cfg)
             self.assertIn(
                 'desmume_screens_layout = "left/right"',
                 (paths.home / ".config/retroarch/config/DeSmuME 2015/DeSmuME 2015.opt").read_text(),

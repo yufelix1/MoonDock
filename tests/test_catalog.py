@@ -2,10 +2,10 @@
 from __future__ import annotations
 
 import json
-from pathlib import Path
 import struct
 import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 from moondock.catalog.discovery import display_title, is_switch_addon

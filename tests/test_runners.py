@@ -2,9 +2,9 @@
 from __future__ import annotations
 
 import json
-from pathlib import Path
 import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 from moondock.runners import controls, retroarch, switch, wine
@@ -104,7 +104,15 @@ class RunnersTests(unittest.TestCase):
         self.assertEqual(
             wine.build_command(
                 exe,
-                {"gamescope": {"width": 1280, "height": 720, "output_width": 1920, "output_height": 1080, "scaler": "fit"}},
+                {
+                    "gamescope": {
+                        "width": 1280,
+                        "height": 720,
+                        "output_width": 1920,
+                        "output_height": 1080,
+                        "scaler": "fit",
+                    }
+                },
                 {},
                 which_fn=lambda x: "/usr/bin/gamescope" if x == "gamescope" else None,
             ),

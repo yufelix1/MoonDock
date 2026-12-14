@@ -1,12 +1,12 @@
 """Unified gamepad return-to-hall shortcut monitor and Sway focus helper."""
 from __future__ import annotations
 
-from collections.abc import Callable
 import os
-from pathlib import Path
 import signal
 import subprocess
 import time
+from collections.abc import Callable
+from pathlib import Path
 
 HOLD_SECONDS = 2.0
 RELEASE_GRACE_SECONDS = 0.45

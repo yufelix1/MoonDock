@@ -5,12 +5,12 @@ import concurrent.futures as cf
 import hashlib
 import json
 import os
-from pathlib import Path
 import shutil
 import subprocess
 import sys
 import tempfile
 import time
+from pathlib import Path
 from urllib.request import Request, urlopen
 from zipfile import ZipFile
 

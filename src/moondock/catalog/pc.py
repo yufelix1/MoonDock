@@ -3,8 +3,8 @@ from __future__ import annotations
 
 import hashlib
 import json
-from pathlib import Path
 import re
+from pathlib import Path
 
 from moondock.catalog.cover_art import ensure_cached_cover
 from moondock.config import MoonDockPaths, atomic_write_text, clean_text, prune_stale_files
@@ -25,7 +25,9 @@ def _load_media_index(paths: MoonDockPaths) -> dict:
         return {}
 
 
-def _external_media(paths: MoonDockPaths, group: str, name: str, exts: tuple[str, ...] = IMAGE_EXTS) -> Path | None:
+def _external_media(
+    paths: MoonDockPaths, group: str, name: str, exts: tuple[str, ...] = IMAGE_EXTS
+) -> Path | None:
     for ext in exts:
         candidate = paths.covers / group / f"{name}{ext}"
         if candidate.is_file():

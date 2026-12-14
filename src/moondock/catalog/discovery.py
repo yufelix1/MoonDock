@@ -1,10 +1,10 @@
 """ROM display title normalization and Switch NSP update/DLC detection."""
 from __future__ import annotations
 
-from pathlib import Path
 import re
 import struct
 import xml.etree.ElementTree as ET
+from pathlib import Path
 
 
 def display_title(stem: str) -> str:
