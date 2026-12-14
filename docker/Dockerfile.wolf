@@ -1,0 +1,29 @@
+# MoonDock Wolf Streaming Server Image built on upstream Games on Whales Wolf
+ARG BASE_IMAGE=ghcr.io/games-on-whales/wolf@sha256:944dcff8039ba905db0c9db86bc9b049abe06a2d1d88acb1dd70665c5c31d659
+FROM ${BASE_IMAGE}
+
+ARG RUNTIME_IMAGE=yufelix1/moondock-runtime:latest
+
+LABEL org.opencontainers.image.title="MoonDock Wolf Server" \
+      org.opencontainers.image.description="Wolf Moonlight streaming server configured for MoonDock" \
+      org.opencontainers.image.licenses="MIT"
+
+ENV MOONDOCK_RUNTIME_IMAGE=${RUNTIME_IMAGE}
+
+USER root
+
+COPY src/ /opt/moondock/src/
+COPY config/wolf/ /opt/moondock/config/
+COPY scripts/wolf/wolf-entrypoint.sh /opt/moondock/wolf-entrypoint.sh
+
+RUN set -eux; \
+    printf '%s\n' \
+        '#!/usr/bin/env python3' \
+        'import sys' \
+        'sys.path.insert(0, "/opt/moondock/src")' \
+        'from moondock.cli import main' \
+        'raise SystemExit(main())' \
+        > /usr/local/bin/moondock; \
+    chmod 0755 /usr/local/bin/moondock /opt/moondock/wolf-entrypoint.sh
+
+ENTRYPOINT ["moondock", "wolf-init"]

@@ -1,0 +1,27 @@
+services:
+  wolf:
+    image: yufelix1/moondock-wolf:latest
+    container_name: moondock-wolf
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      - WOLF_DEFAULT_RUN_UID=${WOLF_DEFAULT_RUN_UID:-1000}
+      - WOLF_DEFAULT_RUN_GID=${WOLF_DEFAULT_RUN_GID:-1001}
+      - MOONDOCK_RUNTIME_IMAGE=yufelix1/moondock-runtime:latest
+      - XDG_RUNTIME_DIR=/tmp/sockets
+      - HOST_APPS_STATE_FOLDER=${MOONDOCK_WOLF_CFG}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:rw
+      - ${MOONDOCK_WOLF_CFG}:/etc/wolf:rw
+      - ${MOONDOCK_LIBRARY}:/moondock/library:rw
+      - ${MOONDOCK_ROMS}:/moondock/roms:ro
+      - ${MOONDOCK_SAVES}:/moondock/saves:rw
+      - ${MOONDOCK_CHEATS}:/moondock/cheats:rw
+      - ${MOONDOCK_COVERS}:/moondock/covers:rw
+      - /dev/shm:/dev/shm:rw
+      - /run/udev:/run/udev:ro
+    devices:
+      - /dev/dri:/dev/dri
+      - /dev/uinput:/dev/uinput
+    device_cgroup_rules:
+      - "c 13:* rmw"

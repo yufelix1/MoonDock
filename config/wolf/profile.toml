@@ -1,0 +1,17 @@
+hostname = "MoonDock"
+config_version = 7
+paired_clients = []
+[[profiles]]
+id = "moonlight-profile-id"
+[[profiles.apps]]
+title = "MoonDock"
+start_virtual_compositor = true
+[profiles.apps.runner]
+type = "docker"
+name = "MoonDock"
+image = "@RUNTIME_IMAGE@"
+env = ["RUN_SWAY=1", "GOW_REQUIRED_DEVICES=/dev/input/event* /dev/dri/*"]
+devices = ["/dev/uinput:/dev/uinput:mrw"]
+ports = []
+mounts = @MOUNTS@
+base_create_json = '''{"HostConfig":{"IpcMode":"private","ShmSize":1073741824,"Privileged":false,"CapAdd":["SYS_NICE","MKNOD"],"SecurityOpt":["seccomp=unconfined","apparmor=unconfined"],"DeviceCgroupRules":["c 13:* rmw"]}}'''

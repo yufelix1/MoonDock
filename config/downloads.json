@@ -1,0 +1,56 @@
+{
+  "gambatte": {
+    "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/gambatte_libretro.so.zip",
+    "sha256": "9ca9d22d150f243d5d15d2481b22b130da554c4e2dd4dfcc6d95849f1a00f497",
+    "file_sha256": "b4b6cc98a89fffd8eeab6608bdc77b6024256bb15c5b1e1e368e908590dde99f"
+  },
+  "fceumm": {
+    "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/fceumm_libretro.so.zip",
+    "sha256": "57f043630c58817103674cbfd356e393ea7c01b0a04b55a3f31f3ded0df1010c",
+    "file_sha256": "e70c02642f77ad62063da90dbe5767027ee0948a0d9a59e6348c6ec46cc51168"
+  },
+  "azahar": {
+    "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/azahar_libretro.so.zip",
+    "sha256": "236793a5ddff989996aac574bd564f0037be71b19963fedaef99c5c0daae90a6",
+    "file_sha256": "0adf5892457d82e1b5ecd27513158bc3acdafc0c8915b684dcb2140e811335a8"
+  },
+  "pcsx2": {
+    "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/pcsx2_libretro.so.zip",
+    "sha256": "11c61a3c1ae93fcf970e63bd131a8568457326a6a1d7e1e10fa52e6c42da5563",
+    "file_sha256": "defdeb710a13c913d4cce880f668ed639877ee0dd54467b1c796cc9c5843d4aa"
+  },
+  "play": {
+    "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/play_libretro.so.zip",
+    "sha256": "935ecbd34bb55b3eba44db66bd58e198ab06f2e1f54e6b61dedee65713630764",
+    "file_sha256": "a147924b9946cb8307d282be9a248a60d8aa342e97980b620dd719d67e7162d2"
+  },
+  "ppsspp": {
+    "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/ppsspp_libretro.so.zip",
+    "sha256": "fb377f1796c260546da8c967c2db424303d8a99615473ccbada1c2f641290c75",
+    "file_sha256": "fe1fbf2208cdc73c72640e0a9d126382dab05d7ee84157dfb57cb9910a5185a2"
+  },
+  "dolphin": {
+    "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/dolphin_libretro.so.zip",
+    "sha256": "9a7fa741e00e616ac39ac8c2270bd9d19275962448907a7f47003505e654260d",
+    "file_sha256": "32fc103bdd89e4b7b73f9c6160bcfe064d982710a6778eb02738248c72032e6c"
+  },
+  "snes9x": {
+    "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/snes9x_libretro.so.zip",
+    "sha256": "80f413f433b94c31a66fc1f9bd56a2ed070e370cc3cf6914bb3586e052a5fc31",
+    "file_sha256": "343953dc1bf015c872b6b5313086c9487ec23fbca1ca926e3531c0923a62b3b0"
+  },
+  "PSP_assets": {
+    "url": "https://buildbot.libretro.com/assets/system/PPSSPP.zip",
+    "sha256": "498269582f3f9fb60fefdd9b6fe5f7a0cc856f645a1296ca010278dc718da362",
+    "tree_sha256": "9df74534e4d4b13809d1b005bd1ce5ba047f5f93351dab51b881fa5d1a8e3c29"
+  },
+  "Wii_assets": {
+    "url": "https://buildbot.libretro.com/assets/system/Dolphin.zip",
+    "sha256": "7e7103f44d2fc16a444cebb000ff7b14a75adea0a89e2495f2fff9f8fc4e55d9",
+    "tree_sha256": "7f25ea1b6c0399ad1054138201483a941727b55589cdf10e8513ef26110bc370"
+  },
+  "eden": {
+    "url": "https://stable.eden-emu.dev/v0.2.1/Eden-Linux-v0.2.1-amd64-gcc-standard.AppImage",
+    "sha256": "2fae658397daf13c118082a3eb65d61a6519967b5e22e6667756baecf6000c5a"
+  }
+}

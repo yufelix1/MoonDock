@@ -1,0 +1,77 @@
+# MoonDock Runtime Image (Pegasus + RetroArch + Eden + Steam + Wine)
+# Builds standalone from upstream Games on Whales Pegasus image, or layers on a local image via:
+#   --build-arg BASE_IMAGE=fnos-fans/runtime:1.1 --build-arg SKIP_EMULATOR_FETCH=1
+ARG BASE_IMAGE=ghcr.io/games-on-whales/pegasus@sha256:816e28f917afe138ab17cea03255207182a53404dbc9f6793ebf7e9fb98acaf9
+FROM ${BASE_IMAGE}
+
+ARG ALLOW_ROLLING_CORES=1
+ARG SKIP_EMULATOR_FETCH=0
+
+LABEL org.opencontainers.image.title="MoonDock Runtime" \
+      org.opencontainers.image.description="MoonDock multi-platform cloud gaming and retro emulation runtime" \
+      org.opencontainers.image.licenses="MIT"
+
+USER root
+
+RUN set -eux; \
+    DNF=$(command -v dnf5 || command -v dnf); \
+    FEDORA_VER=$(rpm -E %fedora); \
+    if ! rpm -q rpmfusion-free-release >/dev/null 2>&1; then \
+        "$DNF" install -y \
+            "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-${FEDORA_VER}.noarch.rpm" \
+            "https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-${FEDORA_VER}.noarch.rpm"; \
+    fi; \
+    "$DNF" install -y --setopt=install_weak_deps=False \
+        7zip \
+        fuse \
+        fuse3 \
+        gamescope \
+        glibc-langpack-en \
+        glibc-langpack-ja \
+        glibc-langpack-zh \
+        google-noto-sans-cjk-vf-fonts \
+        google-noto-serif-cjk-vf-fonts \
+        gstreamer1-plugin-libav \
+        gstreamer1-plugins-ugly \
+        libretro-desmume2015 \
+        libretro-mgba \
+        libretro-pcsx-rearmed \
+        lutris \
+        python3-evdev \
+        python3-i3ipc \
+        python3-pillow \
+        retroarch \
+        retroarch-assets \
+        steam \
+        wine \
+        wine-dxvk \
+        wine-mono \
+        zenity; \
+    "$DNF" clean all
+
+COPY src/ /opt/moondock/src/
+COPY config/retroarch/ config/downloads.json /opt/moondock/config/
+COPY config/sway/moondock.sway.conf /opt/moondock/config/moondock.sway.conf
+COPY scripts/runtime/ /opt/moondock/
+
+RUN set -eux; \
+    printf '%s\n' \
+        '#!/usr/bin/env python3' \
+        'import sys' \
+        'sys.path.insert(0, "/opt/moondock/src")' \
+        'from moondock.cli import main' \
+        'raise SystemExit(main())' \
+        > /usr/local/bin/moondock; \
+    chmod 0755 \
+        /usr/local/bin/moondock \
+        /opt/moondock/startup.sh \
+        /opt/moondock/frontend.sh \
+        /opt/moondock/launch.sh \
+        /opt/moondock/steam-input-init.sh; \
+    mkdir -p /etc/cont-init.d /etc/sway/config.d /opt/gow; \
+    install -m 0755 /opt/moondock/steam-input-init.sh /etc/cont-init.d/95-steam-input.sh; \
+    install -m 0644 /opt/moondock/config/moondock.sway.conf /etc/sway/config.d/99-moondock.conf; \
+    ln -sf /opt/moondock/startup.sh /opt/gow/startup.sh; \
+    if [ "${SKIP_EMULATOR_FETCH}" != "1" ]; then \
+        ALLOW_ROLLING_CORES="${ALLOW_ROLLING_CORES}" moondock fetch-emulators; \
+    fi

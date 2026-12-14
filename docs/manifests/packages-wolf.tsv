@@ -1,0 +1,924 @@
+Package	License	Source RPM
+7zip-26.04-1.fc44.x86_64	LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain	7zip-26.04-1.fc44.src.rpm
+ModemManager-glib-1.24.2-3.fc44.x86_64	LGPL-2.1-or-later	ModemManager-1.24.2-3.fc44.src.rpm
+SDL3-3.4.18-1.fc44.x86_64	Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 OR MIT)	SDL3-3.4.18-1.fc44.src.rpm
+abattis-cantarell-vf-fonts-0.301-17.fc44.noarch	OFL-1.1	abattis-cantarell-fonts-0.301-17.fc44.src.rpm
+abseil-cpp-20260107.1-1.fc44.x86_64	Apache-2.0 AND LicenseRef-Fedora-Public-Domain	abseil-cpp-20260107.1-1.fc44.src.rpm
+adobe-source-code-pro-fonts-2.042.1.062.1.026-9.fc44.noarch	OFL-1.1	adobe-source-code-pro-fonts-2.042.1.062.1.026-9.fc44.src.rpm
+adwaita-cursor-theme-50.0-1.fc44.noarch	LGPL-3.0-only OR CC-BY-SA-3.0	adwaita-icon-theme-50.0-1.fc44.src.rpm
+adwaita-icon-theme-50.0-1.fc44.noarch	LGPL-3.0-only OR CC-BY-SA-3.0	adwaita-icon-theme-50.0-1.fc44.src.rpm
+adwaita-icon-theme-legacy-46.2-7.fc44.noarch	LGPL-3.0-only OR CC-BY-SA-3.0	adwaita-icon-theme-legacy-46.2-7.fc44.src.rpm
+adwaita-mono-fonts-50.0-1.fc44.noarch	OFL-1.1	adwaita-fonts-50.0-1.fc44.src.rpm
+adwaita-sans-fonts-50.0-1.fc44.noarch	OFL-1.1	adwaita-fonts-50.0-1.fc44.src.rpm
+alsa-lib-1.2.16.1-1.fc44.x86_64	LGPL-2.1-or-later	alsa-lib-1.2.16.1-1.fc44.src.rpm
+alternatives-1.33-5.fc44.x86_64	GPL-2.0-only	chkconfig-1.33-5.fc44.src.rpm
+aom-3.15.2-1.fc44.x86_64	BSD-3-Clause	aom-3.15.2-1.fc44.src.rpm
+aribb24-1.0.3^20160216git5e9be27-5.fc44.x86_64	LGPL-3.0-only	aribb24-1.0.3^20160216git5e9be27-5.fc44.src.rpm
+at-spi2-atk-2.60.7-1.fc44.x86_64	LGPL-2.1-or-later	at-spi2-core-2.60.7-1.fc44.src.rpm
+at-spi2-core-2.60.7-1.fc44.x86_64	LGPL-2.1-or-later	at-spi2-core-2.60.7-1.fc44.src.rpm
+atk-2.60.7-1.fc44.x86_64	LGPL-2.1-or-later	at-spi2-core-2.60.7-1.fc44.src.rpm
+atkmm-2.28.5-1.fc44.x86_64	LGPL-2.1-or-later	atkmm-2.28.5-1.fc44.src.rpm
+audit-libs-4.2.1-1.fc44.x86_64	LGPL-2.0-or-later	audit-4.2.1-1.fc44.src.rpm
+authselect-1.7.1-1.fc44.x86_64	GPL-3.0-or-later	authselect-1.7.1-1.fc44.src.rpm
+authselect-libs-1.7.1-1.fc44.x86_64	GPL-3.0-or-later	authselect-1.7.1-1.fc44.src.rpm
+autoconf-2.72-10.fc44.noarch	GPL-2.0-or-later AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GFDL-1.3-or-later AND FSFAP AND X11 AND LicenseRef-Fedora-Public-Domain	autoconf-2.72-10.fc44.src.rpm
+automake-1.18.1-4.fc44.noarch	GPL-2.0-or-later AND GPL-2.0-or-later WITH Autoconf-exception-generic AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception AND GFDL-1.3-or-later AND FSFAP AND FSFUL AND FSFULLR AND FSFULLRWD AND X11 AND LicenseRef-Fedora-Public-Domain	automake-1.18.1-4.fc44.src.rpm
+avahi-glib-0.9~rc2-8.fc44.x86_64	LGPL-2.1-or-later AND LGPL-2.0-or-later AND BSD-2-Clause-Views AND MIT	avahi-0.9~rc2-8.fc44.src.rpm
+avahi-libs-0.9~rc2-8.fc44.x86_64	LGPL-2.1-or-later AND LGPL-2.0-or-later AND BSD-2-Clause-Views AND MIT	avahi-0.9~rc2-8.fc44.src.rpm
+bash-5.3.9-3.fc44.x86_64	GPL-3.0-or-later	bash-5.3.9-3.fc44.src.rpm
+bat-0.26.1-4.fc44.x86_64	Apache-2.0 AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND CC-BY-SA-3.0 AND LGPL-3.0-or-later AND GPL-2.0-only WITH GCC-exception-2.0 AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND Unlicense AND WTFPL AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)	rust-bat-0.26.1-4.fc44.src.rpm
+binutils-2.46.1-1.fc44.x86_64	GPL-3.0-or-later AND (GPL-3.0-or-later WITH Bison-exception-2.2) AND (LGPL-2.0-or-later WITH GCC-exception-2.0) AND BSD-3-Clause AND GFDL-1.3-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later	binutils-2.46.1-1.fc44.src.rpm
+bison-3.8.2-15.fc44.x86_64	GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Bison-exception-2.2 AND GPL-2.0-or-later AND GPL-2.0-or-later WITH Autoconf-exception-generic AND LGPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND FSFULLR AND GFDL-1.3-or-later AND X11	bison-3.8.2-15.fc44.src.rpm
+bluez-libs-5.87+1.git8750129efca8-1.fc44.x86_64	GPL-2.0-or-later	bluez-5.87+1.git8750129efca8-1.fc44.src.rpm
+brotli-1.2.1-1.fc44.x86_64	MIT	brotli-1.2.1-1.fc44.src.rpm
+brotli-devel-1.2.1-1.fc44.x86_64	MIT	brotli-1.2.1-1.fc44.src.rpm
+bubblewrap-0.12.0-1.fc44.x86_64	LGPL-2.1-or-later	bubblewrap-0.12.0-1.fc44.src.rpm
+bzip2-1.0.8-23.fc44.x86_64	BSD-4-Clause	bzip2-1.0.8-23.fc44.src.rpm
+bzip2-devel-1.0.8-23.fc44.x86_64	BSD-4-Clause	bzip2-1.0.8-23.fc44.src.rpm
+bzip2-libs-1.0.8-23.fc44.x86_64	BSD-4-Clause	bzip2-1.0.8-23.fc44.src.rpm
+ca-certificates-2026.2.90_v9.0.317-1.fc44.noarch	MIT AND GPL-2.0-or-later	ca-certificates-2026.2.90_v9.0.317-1.fc44.src.rpm
+cairo-1.18.6-1.fc44.x86_64	LGPL-2.1-only OR MPL-1.1	cairo-1.18.6-1.fc44.src.rpm
+cairo-devel-1.18.6-1.fc44.x86_64	LGPL-2.1-only OR MPL-1.1	cairo-1.18.6-1.fc44.src.rpm
+cairo-gobject-1.18.6-1.fc44.x86_64	LGPL-2.1-only OR MPL-1.1	cairo-1.18.6-1.fc44.src.rpm
+cairo-gobject-devel-1.18.6-1.fc44.x86_64	LGPL-2.1-only OR MPL-1.1	cairo-1.18.6-1.fc44.src.rpm
+cairomm-1.14.5-15.fc44.x86_64	LGPL-2.0-or-later	cairomm-1.14.5-15.fc44.src.rpm
+ccache-4.12.3-1.fc44.x86_64	GPL-3.0-or-later AND Apache-2.0 AND BSL-1.0 AND MIT	ccache-4.12.3-1.fc44.src.rpm
+cdparanoia-libs-10.2-50.fc44.x86_64	LicenseRef-Callaway-LGPLv2	cdparanoia-10.2-50.fc44.src.rpm
+cjson-1.7.19-1.fc44.x86_64	MIT	cjson-1.7.19-1.fc44.src.rpm
+cmake-4.3.0-1.fc44.x86_64	BSD-3-Clause AND MIT-open-group AND Zlib AND Apache-2.0	cmake-4.3.0-1.fc44.src.rpm
+cmake-data-4.3.0-1.fc44.noarch	BSD-3-Clause AND MIT-open-group AND Zlib AND Apache-2.0	cmake-4.3.0-1.fc44.src.rpm
+cmake-filesystem-4.3.0-1.fc44.x86_64	BSD-3-Clause AND MIT-open-group AND Zlib AND Apache-2.0	cmake-4.3.0-1.fc44.src.rpm
+codec2-1.2.0-9.fc44.x86_64	LGPL-2.1-only	codec2-1.2.0-9.fc44.src.rpm
+colord-libs-1.4.8-4.fc44.x86_64	GPL-2.0-or-later AND LGPL-2.1-or-later	colord-1.4.8-4.fc44.src.rpm
+coreutils-9.10-5.fc44.x86_64	GPL-3.0-or-later AND GFDL-1.3-no-invariants-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later	coreutils-9.10-5.fc44.src.rpm
+coreutils-common-9.10-5.fc44.x86_64	GPL-3.0-or-later AND GFDL-1.3-no-invariants-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later	coreutils-9.10-5.fc44.src.rpm
+cpp-16.2.1-3.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel	gcc-16.2.1-3.fc44.src.rpm
+cracklib-2.10.3-1.fc44.x86_64	LGPL-2.1-or-later	cracklib-2.10.3-1.fc44.src.rpm
+crypto-policies-20251128-3.git19878fe.fc44.noarch	LGPL-2.1-or-later	crypto-policies-20251128-3.git19878fe.fc44.src.rpm
+cryptsetup-libs-2.8.8-1.fc44.x86_64	GPL-2.0-or-later WITH cryptsetup-OpenSSL-exception AND LGPL-2.1-or-later WITH cryptsetup-OpenSSL-exception	cryptsetup-2.8.8-1.fc44.src.rpm
+cups-filesystem-2.4.19-3.fc44.noarch	Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause	cups-2.4.19-3.fc44.src.rpm
+cups-libs-2.4.19-3.fc44.x86_64	Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause	cups-2.4.19-3.fc44.src.rpm
+curl-8.18.0-14.fc44.x86_64	curl	curl-8.18.0-14.fc44.src.rpm
+cyrus-sasl-lib-2.1.28-35.fc44.x86_64	BSD-Attribution-HPND-disclaimer	cyrus-sasl-2.1.28-35.fc44.src.rpm
+dbus-1.16.2-1.fc44.x86_64	(AFL-2.1 OR GPL-2.0-or-later) AND GPL-2.0-or-later	dbus-1.16.2-1.fc44.src.rpm
+dbus-broker-37-8.fc44.x86_64	Apache-2.0 AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND (Apache-2.0 OR LGPL-2.1-or-later)	dbus-broker-37-8.fc44.src.rpm
+dbus-common-1.16.2-1.fc44.noarch	(AFL-2.1 OR GPL-2.0-or-later) AND GPL-2.0-or-later	dbus-1.16.2-1.fc44.src.rpm
+dbus-daemon-1.16.2-1.fc44.x86_64	(AFL-2.1 OR GPL-2.0-or-later) AND GPL-2.0-or-later	dbus-1.16.2-1.fc44.src.rpm
+dbus-libs-1.16.2-1.fc44.x86_64	(AFL-2.1 OR GPL-2.0-or-later) AND GPL-2.0-or-later	dbus-1.16.2-1.fc44.src.rpm
+dbus-tools-1.16.2-1.fc44.x86_64	(AFL-2.1 OR GPL-2.0-or-later) AND GPL-2.0-or-later	dbus-1.16.2-1.fc44.src.rpm
+dconf-0.49.0-5.fc44.x86_64	LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later	dconf-0.49.0-5.fc44.src.rpm
+default-fonts-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-am-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ar-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-as-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ast-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-be-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-bg-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-bn-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-bo-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-br-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-chr-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-cjk-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-cjk-mono-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-cjk-sans-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-cjk-serif-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-core-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-core-emoji-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-core-math-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-core-mono-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-core-sans-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-core-serif-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-dv-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-dz-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-el-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-eo-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-eu-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-fa-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-got-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-gu-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-he-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-hi-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-hy-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ia-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ii-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-iu-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ka-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-kab-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-km-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-kn-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ku-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-lo-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-mai-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ml-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-mni-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-mr-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-my-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-nb-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ne-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-nn-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-nqo-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-nr-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-nso-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-or-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-other-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-other-mono-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-other-sans-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-other-serif-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-pa-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ru-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-sat-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-si-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ss-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-syr-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ta-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-te-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-th-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-tn-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ts-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-uk-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ur-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-ve-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-vi-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-xh-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-yi-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+default-fonts-zu-4.3-1.fc44.noarch	GPL-2.0-or-later	langpacks-4.3-1.fc44.src.rpm
+desktop-file-utils-0.28-5.fc44.x86_64	GPL-2.0-or-later	desktop-file-utils-0.28-5.fc44.src.rpm
+device-mapper-1.02.212-2.fc44.x86_64	GPL-2.0-only	lvm2-2.03.38-2.fc44.src.rpm
+device-mapper-libs-1.02.212-2.fc44.x86_64	LGPL-2.1-only	lvm2-2.03.38-2.fc44.src.rpm
+diffutils-3.12-5.fc44.x86_64	GPL-3.0-or-later	diffutils-3.12-5.fc44.src.rpm
+dnf5-5.4.6.0-1.fc44.x86_64	GPL-2.0-or-later	dnf5-5.4.6.0-1.fc44.src.rpm
+dnf5-plugins-5.4.6.0-1.fc44.x86_64	LGPL-2.1-or-later AND GPL-2.0-or-later	dnf5-5.4.6.0-1.fc44.src.rpm
+dns-root-data-2026260100-2.fc44.noarch	BSD-2-Clause and CC0-1.0	dns-root-data-2026260100-2.fc44.src.rpm
+duktape-2.7.0-11.fc44.x86_64	MIT	duktape-2.7.0-11.fc44.src.rpm
+egl-gbm-1.1.4-3.fc44.x86_64	MIT	egl-gbm-1.1.4-3.fc44.src.rpm
+elfutils-debuginfod-client-0.196-1.fc44.x86_64	GPL-3.0-or-later AND (GPL-2.0-or-later OR LGPL-3.0-or-later)	elfutils-0.196-1.fc44.src.rpm
+elfutils-default-yama-scope-0.196-1.fc44.noarch	GPL-2.0-or-later OR LGPL-3.0-or-later	elfutils-0.196-1.fc44.src.rpm
+elfutils-libelf-0.196-1.fc44.x86_64	GPL-2.0-or-later OR LGPL-3.0-or-later	elfutils-0.196-1.fc44.src.rpm
+elfutils-libs-0.196-1.fc44.x86_64	GPL-2.0-or-later OR LGPL-3.0-or-later	elfutils-0.196-1.fc44.src.rpm
+emacs-filesystem-30.2-2.fc44.x86_64	CC0-1.0	emacs-filesystem-30.2-2.fc44.src.rpm
+exempi-2.6.4-9.fc44.x86_64	BSD-3-Clause	exempi-2.6.4-9.fc44.src.rpm
+exiv2-0.28.9-1.fc44.x86_64	GPL-2.0-or-later AND BSD-3-Clause AND LicenseRef-Fedora-Public-Domain	exiv2-0.28.9-1.fc44.src.rpm
+exiv2-libs-0.28.9-1.fc44.x86_64	GPL-2.0-or-later AND BSD-3-Clause AND LicenseRef-Fedora-Public-Domain	exiv2-0.28.9-1.fc44.src.rpm
+expat-2.8.5-1.fc44.x86_64	MIT	expat-2.8.5-1.fc44.src.rpm
+fcft-3.3.3-2.fc44.x86_64	MIT AND Unicode-3.0 AND Zlib	fcft-3.3.3-2.fc44.src.rpm
+fdk-aac-free-2.0.3-2.fc44.x86_64	FDK-AAC	fdk-aac-free-2.0.3-2.fc44.src.rpm
+fedora-gpg-keys-44-2.noarch	MIT	fedora-repos-44-2.src.rpm
+fedora-release-common-44-18.noarch	MIT	fedora-release-44-18.src.rpm
+fedora-release-container-44-18.noarch	MIT	fedora-release-44-18.src.rpm
+fedora-release-identity-container-44-18.noarch	MIT	fedora-release-44-18.src.rpm
+fedora-repos-44-2.noarch	MIT	fedora-repos-44-2.src.rpm
+fftw-libs-single-3.3.10-17.fc44.x86_64	GPL-2.0-or-later AND MIT AND BSD-2-Clause	fftw-3.3.10-17.fc44.src.rpm
+file-libs-5.46-10.fc44.x86_64	BSD-2-Clause-Darwin AND BSD-2-Clause	file-5.46-10.fc44.src.rpm
+filesystem-3.18-52.fc44.x86_64	LicenseRef-Fedora-Public-Domain	filesystem-3.18-52.fc44.src.rpm
+findutils-4.10.0-7.fc44.x86_64	GPL-3.0-or-later	findutils-4.10.0-7.fc44.src.rpm
+flac-libs-1.5.0-8.fc44.x86_64	BSD-3-Clause AND GPL-2.0-or-later AND GFDL-1.3-or-later	flac-1.5.0-8.fc44.src.rpm
+flex-2.6.4-24.fc44.x86_64	BSD-3-Clause-flex AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Bison-exception-2.2 AND GPL-3.0-or-later WITH Texinfo-exception AND FSFAP AND FSFUL AND FSFULLR AND FSFULLRWD AND GPL-2.0-or-later AND X11	flex-2.6.4-24.fc44.src.rpm
+fmt-11.2.0-4.fc44.x86_64	MIT	fmt-11.2.0-4.fc44.src.rpm
+fontawesome-6-brands-fonts-6.7.2-4.fc44.noarch	OFL-1.1-RFN	fontawesome-fonts-6.7.2-4.fc44.src.rpm
+fontawesome-6-free-fonts-6.7.2-4.fc44.noarch	OFL-1.1-RFN	fontawesome-fonts-6.7.2-4.fc44.src.rpm
+fontconfig-2.17.0-4.fc44.x86_64	HPND AND LicenseRef-Fedora-Public-Domain AND Unicode-DFS-2016	fontconfig-2.17.0-4.fc44.src.rpm
+fontconfig-devel-2.17.0-4.fc44.x86_64	HPND AND LicenseRef-Fedora-Public-Domain AND Unicode-DFS-2016	fontconfig-2.17.0-4.fc44.src.rpm
+fonts-filesystem-5.0.0-2.fc44.noarch	MIT	fonts-rpm-macros-5.0.0-2.fc44.src.rpm
+foot-1.27.0-1.fc44.x86_64	MIT AND CC-BY-SA-4.0	foot-1.27.0-1.fc44.src.rpm
+freeglut-3.8.0-2.fc44.x86_64	MIT	freeglut-3.8.0-2.fc44.src.rpm
+freeglut-devel-3.8.0-2.fc44.x86_64	MIT	freeglut-3.8.0-2.fc44.src.rpm
+freetype-2.14.3-1.fc44.x86_64	(FTL OR GPL-2.0-or-later) AND BSD-3-Clause AND MIT AND MIT-Modern-Variant AND LicenseRef-Fedora-Public-Domain AND Zlib	freetype-2.14.3-1.fc44.src.rpm
+freetype-devel-2.14.3-1.fc44.x86_64	(FTL OR GPL-2.0-or-later) AND BSD-3-Clause AND MIT AND MIT-Modern-Variant AND LicenseRef-Fedora-Public-Domain AND Zlib	freetype-2.14.3-1.fc44.src.rpm
+fribidi-1.0.16-4.fc44.x86_64	LGPL-2.1-or-later AND Unicode-DFS-2016	fribidi-1.0.16-4.fc44.src.rpm
+fribidi-devel-1.0.16-4.fc44.x86_64	LGPL-2.1-or-later AND Unicode-DFS-2016	fribidi-1.0.16-4.fc44.src.rpm
+fuse-2.9.9-25.fc44.x86_64	GPL-1.0-or-later	fuse-2.9.9-25.fc44.src.rpm
+fuse-common-3.18.3-1.fc44.x86_64	GPL-1.0-or-later	fuse3-3.18.3-1.fc44.src.rpm
+fuse3-3.18.3-1.fc44.x86_64	GPL-1.0-or-later	fuse3-3.18.3-1.fc44.src.rpm
+fuse3-libs-3.18.3-1.fc44.x86_64	LGPL-2.1-or-later	fuse3-3.18.3-1.fc44.src.rpm
+game-music-emu-0.6.4-3.fc44.x86_64	LicenseRef-Callaway-LGPLv2+	game-music-emu-0.6.4-3.fc44.src.rpm
+gamescope-3.16.29-1.fc44.x86_64	LicenseRef-Callaway-BSD	gamescope-3.16.29-1.fc44.src.rpm
+gawk-5.3.2-3.fc44.x86_64	GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause	gawk-5.3.2-3.fc44.src.rpm
+gcc-16.2.1-3.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel	gcc-16.2.1-3.fc44.src.rpm
+gcc-c++-16.2.1-3.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel	gcc-16.2.1-3.fc44.src.rpm
+gdbm-1.23-11.fc44.x86_64	GPL-3.0-or-later	gdbm-1.23-11.fc44.src.rpm
+gdbm-libs-1.23-11.fc44.x86_64	GPL-3.0-or-later	gdbm-1.23-11.fc44.src.rpm
+gdk-pixbuf2-2.44.6^really2.44.4-3.fc44.x86_64	LGPL-2.1-or-later	gdk-pixbuf2-2.44.6^really2.44.4-3.fc44.src.rpm
+gdk-pixbuf2-devel-2.44.6^really2.44.4-3.fc44.x86_64	LGPL-2.1-or-later	gdk-pixbuf2-2.44.6^really2.44.4-3.fc44.src.rpm
+geoclue2-2.8.2-1.fc44.x86_64	GPL-2.0-or-later	geoclue2-2.8.2-1.fc44.src.rpm
+gettext-0.26-5.fc44.x86_64	GPL-3.0-or-later and LGPL-2.0-or-later and GFDL-1.2-or-later	gettext-0.26-5.fc44.src.rpm
+gettext-common-devel-0.26-5.fc44.noarch	GPL-3.0-or-later	gettext-0.26-5.fc44.src.rpm
+gettext-devel-0.26-5.fc44.x86_64	LGPL-2.0-or-later and GPL-3.0-or-later and GFDL-1.2-or-later	gettext-0.26-5.fc44.src.rpm
+gettext-envsubst-0.26-5.fc44.x86_64	GPL-3.0-or-later and LGPL-2.0-or-later and GFDL-1.2-or-later	gettext-0.26-5.fc44.src.rpm
+gettext-libs-0.26-5.fc44.x86_64	LGPL-2.0-or-later and GPL-3.0-or-later	gettext-0.26-5.fc44.src.rpm
+gettext-runtime-0.26-5.fc44.x86_64	GPL-3.0-or-later and LGPL-2.0-or-later	gettext-0.26-5.fc44.src.rpm
+gi-docgen-fonts-2026.1-3.fc44.noarch	Apache-2.0 OR GPL-3.0-or-later	gi-docgen-2026.1-3.fc44.src.rpm
+giflib-6.1.3-2.fc44.x86_64	MIT	giflib-6.1.3-2.fc44.src.rpm
+git-2.56.0-1.fc44.x86_64	BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT	git-2.56.0-1.fc44.src.rpm
+git-core-2.56.0-1.fc44.x86_64	BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT	git-2.56.0-1.fc44.src.rpm
+git-core-doc-2.56.0-1.fc44.noarch	BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT	git-2.56.0-1.fc44.src.rpm
+gl-manpages-1.1-35.20190306.fc44.noarch	Apache-2.0 AND HPND AND HPND-sell-variant AND MIT AND OpenPBS-2.3 AND SGI-B-2.0 AND W3C-19980720 AND X11	gl-manpages-1.1-35.20190306.fc44.src.rpm
+glfw-3.4-6.fc44.x86_64	Zlib	glfw-3.4-6.fc44.src.rpm
+glib-networking-2.80.1-4.fc44.x86_64	LGPL-2.1-or-later WITH cryptsetup-OpenSSL-exception	glib-networking-2.80.1-4.fc44.src.rpm
+glib2-2.88.4-1.fc44.x86_64	LGPL-2.1-or-later	glib2-2.88.4-1.fc44.src.rpm
+glib2-devel-2.88.4-1.fc44.x86_64	LGPL-2.1-or-later	glib2-2.88.4-1.fc44.src.rpm
+glibc-2.43-9.fc44.x86_64	LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception	glibc-2.43-9.fc44.src.rpm
+glibc-common-2.43-9.fc44.x86_64	LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception	glibc-2.43-9.fc44.src.rpm
+glibc-devel-2.43-9.fc44.x86_64	LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception	glibc-2.43-9.fc44.src.rpm
+glibc-gconv-extra-2.43-9.fc44.x86_64	LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception	glibc-2.43-9.fc44.src.rpm
+glibc-minimal-langpack-2.43-9.fc44.x86_64	LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception	glibc-2.43-9.fc44.src.rpm
+glibmm2.4-2.66.10-1.fc44.x86_64	LGPL-2.1-or-later AND GPL-2.0-or-later	glibmm2.4-2.66.10-1.fc44.src.rpm
+glycin-devel-2.1.5-1.fc44.x86_64	(MPL-2.0 OR LGPL-2.1-or-later) AND Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND CC0-1.0 AND GPL-3.0-or-later AND IJG AND ISC AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)	glycin-2.1.5-1.fc44.src.rpm
+glycin-libs-2.1.5-1.fc44.x86_64	(MPL-2.0 OR LGPL-2.1-or-later) AND Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND CC0-1.0 AND GPL-3.0-or-later AND IJG AND ISC AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)	glycin-2.1.5-1.fc44.src.rpm
+glycin-loaders-2.1.5-1.fc44.x86_64	(MPL-2.0 OR LGPL-2.1-or-later) AND Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND CC0-1.0 AND GPL-3.0-or-later AND IJG AND ISC AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)	glycin-2.1.5-1.fc44.src.rpm
+gmp-6.3.0-5.fc44.x86_64	(LGPL-3.0-or-later OR GPL-2.0-or-later OR (LGPL-3.0-or-later AND GPL-2.0-or-later)) AND GFDL-1.3-invariants-or-later	gmp-6.3.0-5.fc44.src.rpm
+gnulib-l10n-20241231-2.fc44.noarch	LGPL-2.1-or-later	gnulib-l10n-20241231-2.fc44.src.rpm
+gnupg2-2.4.9-16.fc44.x86_64	CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT	gnupg2-2.4.9-16.fc44.src.rpm
+gnupg2-dirmngr-2.4.9-16.fc44.x86_64	CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT	gnupg2-2.4.9-16.fc44.src.rpm
+gnupg2-gpg-agent-2.4.9-16.fc44.x86_64	CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT	gnupg2-2.4.9-16.fc44.src.rpm
+gnupg2-gpgconf-2.4.9-16.fc44.x86_64	CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT	gnupg2-2.4.9-16.fc44.src.rpm
+gnupg2-keyboxd-2.4.9-16.fc44.x86_64	CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT	gnupg2-2.4.9-16.fc44.src.rpm
+gnupg2-verify-2.4.9-16.fc44.x86_64	CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT	gnupg2-2.4.9-16.fc44.src.rpm
+gnutls-3.8.13-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-2.1-or-later	gnutls-3.8.13-1.fc44.src.rpm
+gnutls-dane-3.8.13-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-2.1-or-later	gnutls-3.8.13-1.fc44.src.rpm
+gobject-introspection-1.86.0-3.fc44.x86_64	GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause	gobject-introspection-1.86.0-3.fc44.src.rpm
+google-noto-color-emoji-fonts-20260921-1.fc44.noarch	OFL-1.1 AND Apache-2.0	google-noto-emoji-fonts-20260921-1.fc44.src.rpm
+google-noto-fonts-common-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-naskh-arabic-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-arabic-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-armenian-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-bengali-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-canadian-aboriginal-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-cherokee-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-cjk-vf-fonts-2.004-11.fc44.noarch	OFL-1.1	google-noto-sans-cjk-vf-fonts-2.004-11.fc44.src.rpm
+google-noto-sans-devanagari-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-ethiopic-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-georgian-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-gothic-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-gujarati-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-gurmukhi-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-hebrew-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-kannada-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-khmer-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-lao-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-math-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-meetei-mayek-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-mono-cjk-vf-fonts-2.004-11.fc44.noarch	OFL-1.1	google-noto-sans-cjk-vf-fonts-2.004-11.fc44.src.rpm
+google-noto-sans-mono-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-nko-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-ol-chiki-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-oriya-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-sinhala-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-symbols-2-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-symbols-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-syriac-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-tamil-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-telugu-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-thaana-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-thai-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-sans-yi-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-armenian-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-bengali-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-cjk-vf-fonts-2.003-4.fc44.noarch	OFL-1.1	google-noto-serif-cjk-vf-fonts-2.003-4.fc44.src.rpm
+google-noto-serif-devanagari-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-ethiopic-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-georgian-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-gujarati-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-gurmukhi-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-hebrew-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-kannada-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-khmer-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-lao-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-oriya-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-sinhala-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-tamil-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-telugu-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-thai-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+google-noto-serif-vf-fonts-20251201-2.fc44.noarch	OFL-1.1	google-noto-fonts-20251201-2.fc44.src.rpm
+gpg-pubkey-36f612dcf27f7d1a48a835e4dbfcf71c6d9f90a6-6786af3b.(none)	pubkey	(none)
+gpg-pubkey-79bdb88f9bbf73910fd4095b6a2af96194843c65-5dadbc64.(none)	pubkey	(none)
+gpg-pubkey-e9a491a3de247814e7e067eae06f8ecdd651ff2e-5dadbbc1.(none)	pubkey	(none)
+gpgme-2.0.1-5.fc44.x86_64	LGPL-2.1-or-later AND MIT	gpgme-2.0.1-5.fc44.src.rpm
+gpgmepp-2.0.1-5.fc44.x86_64	LGPL-2.1-or-later AND MIT	gpgme-2.0.1-5.fc44.src.rpm
+gpsd-libs-3.27.5-5.fc44.x86_64	BSD-2-Clause	gpsd-3.27.5-5.fc44.src.rpm
+graphene-1.10.8-4.fc44.x86_64	MIT	graphene-1.10.8-4.fc44.src.rpm
+graphite2-1.3.14-20.fc44.x86_64	LGPL-2.1-or-later OR MPL-2.0 OR GPL-2.0-or-later	graphite2-1.3.14-20.fc44.src.rpm
+graphite2-devel-1.3.14-20.fc44.x86_64	LGPL-2.1-or-later OR MPL-2.0 OR GPL-2.0-or-later	graphite2-1.3.14-20.fc44.src.rpm
+grep-3.12-3.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later AND LGPL-2.0-or-later AND GFDL-1.3-no-invariants-or-later	grep-3.12-3.fc44.src.rpm
+grim-1.5.0-3.fc44.x86_64	MIT	grim-1.5.0-3.fc44.src.rpm
+groff-base-1.23.0-12.fc44.x86_64	GPL-3.0-or-later AND GFDL-1.3-or-later AND BSD-4-Clause-UC AND MIT AND X11 AND LicenseRef-Fedora-Public-Domain	groff-1.23.0-12.fc44.src.rpm
+gsettings-desktop-schemas-50.1-1.fc44.x86_64	LGPL-2.1-or-later	gsettings-desktop-schemas-50.1-1.fc44.src.rpm
+gsm-1.0.24-2.fc44.x86_64	tu-berlin-2.0	gsm-1.0.24-2.fc44.src.rpm
+gstreamer1-1.28.8-1.fc44.x86_64	LGPL-2.1-or-later	gstreamer1-1.28.8-1.fc44.src.rpm
+gstreamer1-plugins-base-1.28.8-1.fc44.x86_64	LGPL-2.1-or-later	gstreamer1-plugins-base-1.28.8-1.fc44.src.rpm
+gtk-layer-shell-0.10.0-1.fc44.x86_64	LGPL-3.0-or-later and MIT	gtk-layer-shell-0.10.0-1.fc44.src.rpm
+gtk-update-icon-cache-3.24.52-2.fc44.x86_64	LGPL-2.0-or-later	gtk3-3.24.52-2.fc44.src.rpm
+gtk3-3.24.52-2.fc44.x86_64	LGPL-2.0-or-later	gtk3-3.24.52-2.fc44.src.rpm
+gtkmm3.0-3.24.11-1.fc44.x86_64	LGPL-2.1-or-later AND GPL-2.0-or-later	gtkmm3.0-3.24.11-1.fc44.src.rpm
+gzip-1.14-2.fc44.x86_64	GPL-3.0-or-later AND GFDL-1.3-only	gzip-1.14-2.fc44.src.rpm
+harfbuzz-14.1.0-2.fc44.x86_64	MIT-Modern-Variant	harfbuzz-14.1.0-2.fc44.src.rpm
+harfbuzz-cairo-14.1.0-2.fc44.x86_64	MIT-Modern-Variant	harfbuzz-14.1.0-2.fc44.src.rpm
+harfbuzz-devel-14.1.0-2.fc44.x86_64	MIT-Modern-Variant	harfbuzz-14.1.0-2.fc44.src.rpm
+harfbuzz-gpu-14.1.0-2.fc44.x86_64	MIT-Modern-Variant	harfbuzz-14.1.0-2.fc44.src.rpm
+harfbuzz-icu-14.1.0-2.fc44.x86_64	MIT-Modern-Variant	harfbuzz-14.1.0-2.fc44.src.rpm
+harfbuzz-raster-14.1.0-2.fc44.x86_64	MIT-Modern-Variant	harfbuzz-14.1.0-2.fc44.src.rpm
+harfbuzz-vector-14.1.0-2.fc44.x86_64	MIT-Modern-Variant	harfbuzz-14.1.0-2.fc44.src.rpm
+hicolor-icon-theme-0.18-3.fc44.noarch	GPL-2.0-or-later	hicolor-icon-theme-0.18-3.fc44.src.rpm
+highway-1.3.0-2.fc44.x86_64	Apache-2.0	highway-1.3.0-2.fc44.src.rpm
+hiredis-1.2.0-8.fc44.x86_64	LicenseRef-Callaway-BSD	hiredis-1.2.0-8.fc44.src.rpm
+hwdata-0.412-1.fc44.noarch	GPL-2.0-or-later	hwdata-0.412-1.fc44.src.rpm
+ilbc-3.0.4-19.fc44.x86_64	BSD-3-Clause	ilbc-3.0.4-19.fc44.src.rpm
+ima-evm-utils-libs-1.6.2-8.fc44.x86_64	LGPL-2.0-or-later	ima-evm-utils-1.6.2-8.fc44.src.rpm
+inih-62-2.fc44.x86_64	BSD-3-Clause	inih-62-2.fc44.src.rpm
+inih-cpp-62-2.fc44.x86_64	BSD-3-Clause	inih-62-2.fc44.src.rpm
+intel-gmmlib-22.10.2-1.fc44.x86_64	MIT AND BSD-3-Clause	intel-gmmlib-22.10.2-1.fc44.src.rpm
+intel-media-driver-26.1.5-1.fc44.x86_64	MIT and BSD	intel-media-driver-26.1.5-1.fc44.src.rpm
+intel-mediasdk-23.2.2-11.fc44.x86_64	MIT	intel-mediasdk-23.2.2-11.fc44.src.rpm
+intel-vpl-gpu-rt-26.3.4-1.fc44.x86_64	MIT	intel-vpl-gpu-rt-26.3.4-1.fc44.src.rpm
+iso-codes-4.20.1-3.fc44.noarch	LGPL-2.1-or-later	iso-codes-4.20.1-3.fc44.src.rpm
+jansson-2.14-4.fc44.x86_64	MIT AND LicenseRef-Fedora-Public-Domain	jansson-2.14-4.fc44.src.rpm
+jbigkit-libs-2.1-33.fc44.x86_64	GPL-2.0-or-later	jbigkit-2.1-33.fc44.src.rpm
+jomolhari-fonts-0.003-45.fc44.noarch	OFL-1.1	jomolhari-fonts-0.003-45.fc44.src.rpm
+jq-1.8.1-3.fc44.x86_64	MIT AND ICU AND CC-BY-3.0	jq-1.8.1-3.fc44.src.rpm
+json-c-0.18-8.fc44.x86_64	MIT	json-c-0.18-8.fc44.src.rpm
+json-glib-1.10.8-5.fc44.x86_64	LGPL-2.1-or-later	json-glib-1.10.8-5.fc44.src.rpm
+jsoncpp-1.9.6-3.fc44.x86_64	LicenseRef-Fedora-Public-Domain OR MIT	jsoncpp-1.9.6-3.fc44.src.rpm
+kbd-2.9.0-4.fc44.x86_64	GPL-2.0-or-later	kbd-2.9.0-4.fc44.src.rpm
+kbd-legacy-2.9.0-4.fc44.noarch	GPL-2.0-or-later	kbd-2.9.0-4.fc44.src.rpm
+kbd-misc-2.9.0-4.fc44.noarch	GPL-2.0-or-later	kbd-2.9.0-4.fc44.src.rpm
+kernel-headers-7.2.4-200.fc44.x86_64	((GPL-2.0-only WITH Linux-syscall-note) OR BSD-2-Clause) AND ((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause) AND ((GPL-2.0-only WITH Linux-syscall-note) OR CDDL-1.0) AND ((GPL-2.0-only WITH Linux-syscall-note) OR Linux-OpenIB) AND ((GPL-2.0-only WITH Linux-syscall-note) OR MIT) AND ((GPL-2.0-or-later WITH Linux-syscall-note) OR BSD-3-Clause) AND ((GPL-2.0-or-later WITH Linux-syscall-note) OR MIT) AND BSD-3-Clause AND (GPL-1.0-or-later WITH Linux-syscall-note) AND GPL-2.0-only AND (GPL-2.0-only WITH Linux-syscall-note) AND (GPL-2.0-or-later WITH Linux-syscall-note) AND (LGPL-2.0-or-later WITH Linux-syscall-note) AND (LGPL-2.1-only WITH Linux-syscall-note) AND (LGPL-2.1-or-later WITH Linux-syscall-note) AND MIT	kernel-headers-7.2.4-200.fc44.src.rpm
+keyutils-libs-1.6.3-7.fc44.x86_64	GPL-2.0-or-later AND LGPL-2.1-or-later	keyutils-1.6.3-7.fc44.src.rpm
+kitty-0.47.1-1.fc44.x86_64	GPL-3.0-only AND LGPL-2.1-or-later AND Zlib AND (MIT AND CC0-1.0) AND BSD-2-Clause AND CC0-1.0 AND MIT	kitty-0.47.1-1.fc44.src.rpm
+kitty-kitten-0.47.1-1.fc44.x86_64	Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-3.0-only AND MIT AND OFL-1.1	kitty-0.47.1-1.fc44.src.rpm
+kitty-shell-integration-0.47.1-1.fc44.noarch	GPL-3.0-only AND MIT	kitty-0.47.1-1.fc44.src.rpm
+kitty-terminfo-0.47.1-1.fc44.noarch	GPL-3.0-only	kitty-0.47.1-1.fc44.src.rpm
+kmod-34.2-4.fc44.x86_64	GPL-2.0-or-later AND GPL-3.0-or-later AND FSFUL AND FSFULLRWD AND LGPL-2.1-only AND LGPL-2.1-or-later AND X11	kmod-34.2-4.fc44.src.rpm
+kmod-libs-34.2-4.fc44.x86_64	GPL-2.0-or-later AND GPL-3.0-or-later AND FSFUL AND FSFULLRWD AND LGPL-2.1-only AND LGPL-2.1-or-later AND X11	kmod-34.2-4.fc44.src.rpm
+krb5-libs-1.22.2-4.fc44.x86_64	Brian-Gladman-2-Clause AND BSD-2-Clause AND (BSD-2-Clause OR GPL-2.0-or-later) AND BSD-2-Clause-first-lines AND BSD-3-Clause AND BSD-4-Clause AND CMU-Mach-nodoc AND FSFULLRWD AND HPND AND HPND-export2-US AND HPND-export-US AND HPND-export-US-acknowledgement AND HPND-export-US-modify AND ISC AND MIT AND MIT-CMU AND OLDAP-2.8 AND OpenVision	krb5-1.22.2-4.fc44.src.rpm
+lame-libs-3.100-21.fc44.x86_64	LGPL-2.0-or-later AND LGPL-2.1-or-later	lame-3.100-21.fc44.src.rpm
+lcms2-2.16-7.fc44.x86_64	MIT AND GPL-3.0-or-later	lcms2-2.16-7.fc44.src.rpm
+lcms2-devel-2.16-7.fc44.x86_64	MIT AND GPL-3.0-or-later	lcms2-2.16-7.fc44.src.rpm
+less-710-1.fc44.x86_64	(GPL-3.0-only OR BSD-2-Clause) AND GPL-2.0-or-later	less-710-1.fc44.src.rpm
+less-color-710-1.fc44.x86_64	GPL-2.0-or-later	less-710-1.fc44.src.rpm
+libGLEW-2.2.0-12.fc44.x86_64	LicenseRef-Callaway-BSD AND LicenseRef-Callaway-MIT	glew-2.2.0-12.fc44.src.rpm
+libICE-1.1.2-4.fc44.x86_64	MIT-open-group	libICE-1.1.2-4.fc44.src.rpm
+libSM-1.2.5-4.fc44.x86_64	MIT AND MIT-open-group	libSM-1.2.5-4.fc44.src.rpm
+libX11-1.8.13-3.fc44.x86_64	MIT AND X11	libX11-1.8.13-3.fc44.src.rpm
+libX11-common-1.8.13-3.fc44.noarch	MIT AND X11	libX11-1.8.13-3.fc44.src.rpm
+libX11-devel-1.8.13-3.fc44.x86_64	MIT AND X11	libX11-1.8.13-3.fc44.src.rpm
+libX11-xcb-1.8.13-3.fc44.x86_64	MIT AND X11	libX11-1.8.13-3.fc44.src.rpm
+libXau-1.0.12-4.fc44.x86_64	MIT-open-group	libXau-1.0.12-4.fc44.src.rpm
+libXau-devel-1.0.12-4.fc44.x86_64	MIT-open-group	libXau-1.0.12-4.fc44.src.rpm
+libXcomposite-0.4.6-7.fc44.x86_64	MIT AND HPND-sell-variant	libXcomposite-0.4.6-7.fc44.src.rpm
+libXcursor-1.2.3-4.fc44.x86_64	HPND-sell-variant	libXcursor-1.2.3-4.fc44.src.rpm
+libXdamage-1.1.6-7.fc44.x86_64	HPND-sell-variant	libXdamage-1.1.6-7.fc44.src.rpm
+libXdamage-devel-1.1.6-7.fc44.x86_64	HPND-sell-variant	libXdamage-1.1.6-7.fc44.src.rpm
+libXdmcp-1.1.5-5.fc44.x86_64	MIT-open-group	libXdmcp-1.1.5-5.fc44.src.rpm
+libXext-1.3.6-5.fc44.x86_64	MIT-open-group AND X11 AND HPND AND HPND-sell-variant AND SMLNJ AND MIT AND ISC AND HPND-doc AND HPND-doc-sell	libXext-1.3.6-5.fc44.src.rpm
+libXext-devel-1.3.6-5.fc44.x86_64	MIT-open-group AND X11 AND HPND AND HPND-sell-variant AND SMLNJ AND MIT AND ISC AND HPND-doc AND HPND-doc-sell	libXext-1.3.6-5.fc44.src.rpm
+libXfixes-6.0.1-7.fc44.x86_64	MIT AND HPND-sell-variant	libXfixes-6.0.1-7.fc44.src.rpm
+libXfixes-devel-6.0.1-7.fc44.x86_64	MIT AND HPND-sell-variant	libXfixes-6.0.1-7.fc44.src.rpm
+libXfont2-2.0.9-1.fc44.x86_64	BSD-2-Clause AND BSD-4-Clause-UC AND HPND-sell-variant AND MIT-open-group AND SMLNJ AND X11	libXfont2-2.0.9-1.fc44.src.rpm
+libXft-2.3.8-10.fc44.x86_64	HPND-sell-variant	libXft-2.3.8-10.fc44.src.rpm
+libXft-devel-2.3.8-10.fc44.x86_64	HPND-sell-variant	libXft-2.3.8-10.fc44.src.rpm
+libXi-1.8.3-1.fc44.x86_64	MIT-open-group AND SMLNJ AND MIT	libXi-1.8.3-1.fc44.src.rpm
+libXinerama-1.1.5-10.fc44.x86_64	MIT AND MIT-open-group AND X11	libXinerama-1.1.5-10.fc44.src.rpm
+libXmu-1.2.1-5.fc44.x86_64	MIT-open-group AND SMLNJ AND X11 AND ISC	libXmu-1.2.1-5.fc44.src.rpm
+libXrandr-1.5.4-7.fc44.x86_64	HPND-sell-variant	libXrandr-1.5.4-7.fc44.src.rpm
+libXrender-0.9.12-4.fc44.x86_64	HPND-sell-variant	libXrender-0.9.12-4.fc44.src.rpm
+libXrender-devel-0.9.12-4.fc44.x86_64	HPND-sell-variant	libXrender-0.9.12-4.fc44.src.rpm
+libXres-1.2.2-7.fc44.x86_64	X11	libXres-1.2.2-7.fc44.src.rpm
+libXt-1.3.1-4.fc44.x86_64	MIT AND HPND-sell-variant AND SMLNJ AND MIT-open-group AND X11	libXt-1.3.1-4.fc44.src.rpm
+libXtst-1.2.5-4.fc44.x86_64	MIT-open-group AND HPND-sell-variant AND X11 AND HPND-doc AND HPND-doc-sell	libXtst-1.2.5-4.fc44.src.rpm
+libXv-1.0.13-4.fc44.x86_64	SMLNJ AND HPND-sell-variant	libXv-1.0.13-4.fc44.src.rpm
+libXxf86vm-1.1.6-4.fc44.x86_64	X11-distribute-modifications-variant	libXxf86vm-1.1.6-4.fc44.src.rpm
+libacl-2.4.0-1.fc44.x86_64	LGPL-2.1-or-later	acl-2.4.0-1.fc44.src.rpm
+libaom-3.15.2-1.fc44.x86_64	BSD-3-Clause	aom-3.15.2-1.fc44.src.rpm
+libaom-devel-3.15.2-1.fc44.x86_64	BSD-3-Clause	aom-3.15.2-1.fc44.src.rpm
+libarchive-3.8.7-1.fc44.x86_64	BSD-2-Clause AND FSFULLR AND GPL-2.0-or-later WITH Libtool-exception AND BSD-3-Clause AND FSFUL	libarchive-3.8.7-1.fc44.src.rpm
+libaribcaption-1.1.1-4.fc44.x86_64	MIT	libaribcaption-1.1.1-4.fc44.src.rpm
+libassuan-2.5.7-5.fc44.x86_64	GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later	libassuan-2.5.7-5.fc44.src.rpm
+libasyncns-0.8-34.fc44.x86_64	LGPL-2.1-or-later	libasyncns-0.8-34.fc44.src.rpm
+libatomic-16.2.1-3.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel	gcc-16.2.1-3.fc44.src.rpm
+libattr-2.6.0-1.fc44.x86_64	LGPL-2.1-or-later	attr-2.6.0-1.fc44.src.rpm
+libavcodec-free-8.1.3-1.fc44.x86_64	GPL-3.0-or-later	ffmpeg-8.1.3-1.fc44.src.rpm
+libavformat-free-8.1.3-1.fc44.x86_64	GPL-3.0-or-later	ffmpeg-8.1.3-1.fc44.src.rpm
+libavif-1.3.0-4.fc44.x86_64	BSD-2-Clause AND IJG AND Apache-2.0 AND BSD-3-Clause	libavif-1.3.0-4.fc44.src.rpm
+libavutil-free-8.1.3-1.fc44.x86_64	GPL-3.0-or-later	ffmpeg-8.1.3-1.fc44.src.rpm
+libblkid-2.41.6-1.fc44.x86_64	LGPL-2.1-or-later	util-linux-2.41.6-1.fc44.src.rpm
+libblkid-devel-2.41.6-1.fc44.x86_64	LGPL-2.1-or-later	util-linux-2.41.6-1.fc44.src.rpm
+libbluray-1.4.0-3.fc44.x86_64	LGPL-2.0-or-later	libbluray-1.4.0-3.fc44.src.rpm
+libbpf-1.6.3-2.fc44.x86_64	LGPL-2.1-only OR BSD-2-Clause	libbpf-1.6.3-2.fc44.src.rpm
+libbrotli-1.2.1-1.fc44.x86_64	MIT	brotli-1.2.1-1.fc44.src.rpm
+libcamera-0.7.2-2.fc44.x86_64	LGPL-2.1-or-later	libcamera-0.7.2-2.fc44.src.rpm
+libcamera-ipa-0.7.2-2.fc44.x86_64	LGPL-2.1-or-later AND BSD-2-Clause	libcamera-0.7.2-2.fc44.src.rpm
+libcanberra-0.30-39.fc44.x86_64	LGPL-2.1-or-later	libcanberra-0.30-39.fc44.src.rpm
+libcanberra-gtk3-0.30-39.fc44.x86_64	LGPL-2.1-or-later	libcanberra-0.30-39.fc44.src.rpm
+libcap-2.78-1.fc44.x86_64	BSD-3-Clause OR GPL-2.0-only	libcap-2.78-1.fc44.src.rpm
+libcap-ng-0.9.6-1.fc44.x86_64	LGPL-2.0-or-later	libcap-ng-0.9.6-1.fc44.src.rpm
+libcbor-0.13.0-2.fc44.x86_64	MIT	libcbor-0.13.0-2.fc44.src.rpm
+libchromaprint-1.6.0-4.fc44.x86_64	GPL-2.0-or-later	chromaprint-1.6.0-4.fc44.src.rpm
+libcloudproviders-0.4.1-1.fc44.x86_64	LGPL-3.0-or-later	libcloudproviders-0.4.1-1.fc44.src.rpm
+libcom_err-1.47.3-4.fc44.x86_64	MIT	e2fsprogs-1.47.3-4.fc44.src.rpm
+libcue-2.3.0-14.fc44.x86_64	GPL-2.0-only AND BSD-2-Clause	libcue-2.3.0-14.fc44.src.rpm
+libcurl-8.18.0-14.fc44.x86_64	curl	curl-8.18.0-14.fc44.src.rpm
+libdatrie-0.2.14-2.fc44.x86_64	LGPL-2.1-or-later	libdatrie-0.2.14-2.fc44.src.rpm
+libdatrie-devel-0.2.14-2.fc44.x86_64	LGPL-2.1-or-later	libdatrie-0.2.14-2.fc44.src.rpm
+libdav1d-1.5.4-1.fc44.x86_64	BSD-2-Clause AND ISC	dav1d-1.5.4-1.fc44.src.rpm
+libdav1d-devel-1.5.4-1.fc44.x86_64	BSD-2-Clause AND ISC	dav1d-1.5.4-1.fc44.src.rpm
+libdbusmenu-16.04.0-31.fc44.x86_64	(LGPL-3.0-only OR LGPL-2.1-only) AND GPL-3.0-only	libdbusmenu-16.04.0-31.fc44.src.rpm
+libdbusmenu-gtk3-16.04.0-31.fc44.x86_64	(LGPL-3.0-only OR LGPL-2.1-only) AND GPL-3.0-only	libdbusmenu-16.04.0-31.fc44.src.rpm
+libdecor-0.2.5-2.fc44.x86_64	MIT	libdecor-0.2.5-2.fc44.src.rpm
+libdisplay-info-0.3.0-1.fc44.x86_64	MIT	libdisplay-info-0.3.0-1.fc44.src.rpm
+libdnf5-5.4.6.0-1.fc44.x86_64	LGPL-2.1-or-later	dnf5-5.4.6.0-1.fc44.src.rpm
+libdnf5-cli-5.4.6.0-1.fc44.x86_64	LGPL-2.1-or-later	dnf5-5.4.6.0-1.fc44.src.rpm
+libdrm-2.4.134-1.fc44.x86_64	MIT	libdrm-2.4.134-1.fc44.src.rpm
+libdrm-devel-2.4.134-1.fc44.x86_64	MIT	libdrm-2.4.134-1.fc44.src.rpm
+libdvdnav-7.0.0-1.fc44.x86_64	GPL-2.0-or-later AND LGPL-2.1-or-later	libdvdnav-7.0.0-1.fc44.src.rpm
+libdvdread-7.0.1-1.fc44.x86_64	GPL-2.0-or-later AND LGPL-2.1-or-later AND (GPL-2.0-only OR GPL-3.0-only) AND LicenseRef-Fedora-Public-Domain	libdvdread-7.0.1-1.fc44.src.rpm
+libebur128-1.2.6-15.fc44.x86_64	MIT	libebur128-1.2.6-15.fc44.src.rpm
+libeconf-0.7.9-3.fc44.x86_64	MIT	libeconf-0.7.9-3.fc44.src.rpm
+libedit-3.1-59.20260512cvs.fc44.x86_64	BSD-3-Clause AND BSD-2-Clause AND ISC	libedit-3.1-59.20260512cvs.fc44.src.rpm
+libei-1.6.0-2.fc44.x86_64	MIT	libei-1.6.0-2.fc44.src.rpm
+libeis-1.6.0-2.fc44.x86_64	MIT	libei-1.6.0-2.fc44.src.rpm
+libepoxy-1.5.10-12.fc44.x86_64	MIT	libepoxy-1.5.10-12.fc44.src.rpm
+libevdev-1.13.7-1.fc44.x86_64	MIT	libevdev-1.13.7-1.fc44.src.rpm
+libevent-2.1.13-1.fc44.x86_64	BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain	libevent-2.1.13-1.fc44.src.rpm
+libfdisk-2.41.6-1.fc44.x86_64	LGPL-2.1-or-later	util-linux-2.41.6-1.fc44.src.rpm
+libffi-3.5.2-2.fc44.x86_64	MIT AND CC-PDDC AND (GPL-3.0-or-later WITH Texinfo-exception)	libffi-3.5.2-2.fc44.src.rpm
+libffi-devel-3.5.2-2.fc44.x86_64	MIT AND CC-PDDC AND (GPL-3.0-or-later WITH Texinfo-exception)	libffi-3.5.2-2.fc44.src.rpm
+libfido2-1.16.0-5.fc44.x86_64	BSD-2-Clause	libfido2-1.16.0-5.fc44.src.rpm
+libfontenc-1.1.8-5.fc44.x86_64	MIT	libfontenc-1.1.8-5.fc44.src.rpm
+libfsverity-1.6-4.fc44.x86_64	LicenseRef-Callaway-BSD	fsverity-utils-1.6-4.fc44.src.rpm
+libgcc-16.2.1-3.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel	gcc-16.2.1-3.fc44.src.rpm
+libgcrypt-1.12.2-1.fc44.x86_64	BSD-3-Clause AND (BSD-3-Clause OR GPL-2.0-only) AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND MIT-Modern-Variant	libgcrypt-1.12.2-1.fc44.src.rpm
+libgexiv2-0.16.2-1.fc44.x86_64	GPL-2.0-or-later	libgexiv2-0.16.2-1.fc44.src.rpm
+libgit2-1.9.7-1.fc44.x86_64	GPL-2.0-only WITH GCC-exception-2.0 AND MIT AND LicenseRef-Fedora-Public-Domain AND Apache-2.0 AND SSLeay-standalone AND BSD-2-Clause AND NCSA AND Unlicense	libgit2-1.9.7-1.fc44.src.rpm
+libglvnd-1.7.0-9.fc44.x86_64	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro	libglvnd-1.7.0-9.fc44.src.rpm
+libglvnd-core-devel-1.7.0-9.fc44.x86_64	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro	libglvnd-1.7.0-9.fc44.src.rpm
+libglvnd-devel-1.7.0-9.fc44.x86_64	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro	libglvnd-1.7.0-9.fc44.src.rpm
+libglvnd-egl-1.7.0-9.fc44.x86_64	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro	libglvnd-1.7.0-9.fc44.src.rpm
+libglvnd-gles-1.7.0-9.fc44.x86_64	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro	libglvnd-1.7.0-9.fc44.src.rpm
+libglvnd-glx-1.7.0-9.fc44.x86_64	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro	libglvnd-1.7.0-9.fc44.src.rpm
+libglvnd-opengl-1.7.0-9.fc44.x86_64	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro	libglvnd-1.7.0-9.fc44.src.rpm
+libgomp-16.2.1-3.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel	gcc-16.2.1-3.fc44.src.rpm
+libgpg-error-1.58-2.fc44.x86_64	LGPL-2.1-or-later AND (BSD-3-Clause OR LGPL-2.1-or-later) AND FSFULLR AND GPL-2.0-or-later	libgpg-error-1.58-2.fc44.src.rpm
+libgsf-1.14.60-1.fc44.x86_64	LGPL-2.1-only	libgsf-1.14.60-1.fc44.src.rpm
+libgudev-238-9.fc44.x86_64	LGPL-2.1-or-later	libgudev-238-9.fc44.src.rpm
+libgudev-devel-238-9.fc44.x86_64	LGPL-2.1-or-later	libgudev-238-9.fc44.src.rpm
+libgusb-0.4.9-5.fc44.x86_64	LGPL-2.1-or-later	libgusb-0.4.9-5.fc44.src.rpm
+libgxps-0.3.2-12.fc44.x86_64	LGPL-2.1-or-later	libgxps-0.3.2-12.fc44.src.rpm
+libheif-1.23.6-1.fc44.x86_64	LGPL-3.0-or-later and MIT	libheif-1.23.6-1.fc44.src.rpm
+libheif-ffmpeg-1.23.6-1.fc44.x86_64	MIT	libheif-1.23.6-1.fc44.src.rpm
+libicu-77.1-3.fc44.x86_64	Unicode-DFS-2016 AND BSD-2-Clause AND BSD-3-Clause AND NAIST-2003 AND LicenseRef-Fedora-Public-Domain	icu-77.1-3.fc44.src.rpm
+libicu-devel-77.1-3.fc44.x86_64	Unicode-DFS-2016 AND BSD-2-Clause AND BSD-3-Clause AND NAIST-2003 AND LicenseRef-Fedora-Public-Domain	icu-77.1-3.fc44.src.rpm
+libidn2-2.3.8-3.fc44.x86_64	(GPL-2.0-or-later OR LGPL-3.0-or-later) AND GPL-3.0-or-later	libidn2-2.3.8-3.fc44.src.rpm
+libimobiledevice-1.4.0-3.fc44.x86_64	LGPL-2.0-or-later AND MIT AND Zlib	libimobiledevice-1.4.0-3.fc44.src.rpm
+libimobiledevice-glue-1.3.2-1.fc44.x86_64	LGPL-2.1-or-later	libimobiledevice-glue-1.3.2-1.fc44.src.rpm
+libinput-1.31.3-1.fc44.x86_64	MIT	libinput-1.31.3-1.fc44.src.rpm
+libjpeg-turbo-3.1.3-1.fc44.x86_64	Zlib AND BSD-3-Clause AND MIT AND IJG	libjpeg-turbo-3.1.3-1.fc44.src.rpm
+libjxl-0.11.2-1.fc44.x86_64	BSD-3-Clause AND Apache-2.0 AND Zlib	jpegxl-0.11.2-1.fc44.src.rpm
+libksba-1.6.7-5.fc44.x86_64	GPL-3.0-or-later AND LGPL-2.1-or-later AND (LGPL-3.0-or-later OR GPL-2.0-or-later)	libksba-1.6.7-5.fc44.src.rpm
+liblastlog2-2.41.6-1.fc44.x86_64	BSD-2-Clause	util-linux-2.41.6-1.fc44.src.rpm
+liblc3-1.1.3-7.fc44.x86_64	Apache-2.0	liblc3-1.1.3-7.fc44.src.rpm
+libldac-2.0.2.3-19.fc44.x86_64	Apache-2.0	libldac-2.0.2.3-19.fc44.src.rpm
+libldb-4.24.7-1.fc44.x86_64	LGPL-3.0-or-later	samba-4.24.7-1.fc44.src.rpm
+liblerc-4.0.0-10.fc44.x86_64	Apache-2.0	liblerc-4.0.0-10.fc44.src.rpm
+libliftoff-0.5.0-5.fc44.x86_64	MIT	libliftoff-0.5.0-5.fc44.src.rpm
+libmodplug-0.8.9.0-29.fc44.x86_64	LicenseRef-Fedora-Public-Domain	libmodplug-0.8.9.0-29.fc44.src.rpm
+libmodulemd-2.15.3-1.fc44.x86_64	MIT	libmodulemd-2.15.3-1.fc44.src.rpm
+libmount-2.41.6-1.fc44.x86_64	LGPL-2.1-or-later	util-linux-2.41.6-1.fc44.src.rpm
+libmount-devel-2.41.6-1.fc44.x86_64	LGPL-2.1-or-later	util-linux-2.41.6-1.fc44.src.rpm
+libmpc-1.4.1-1.fc44.x86_64	LGPL-3.0-or-later AND FSFAP	libmpc-1.4.1-1.fc44.src.rpm
+libmpdclient-2.26-1.fc44.x86_64	BSD-2-Clause OR BSD-3-Clause	libmpdclient-2.26-1.fc44.src.rpm
+libnghttp2-1.68.0-5.fc44.x86_64	MIT	nghttp2-1.68.0-5.fc44.src.rpm
+libnghttp3-1.18.0-1.fc44.x86_64	MIT	nghttp3-1.18.0-1.fc44.src.rpm
+libnl3-3.12.0-3.fc44.x86_64	LGPL-2.1-only	libnl3-3.12.0-3.fc44.src.rpm
+libnotify-0.8.8-1.fc44.x86_64	LGPL-2.1-or-later	libnotify-0.8.8-1.fc44.src.rpm
+libnsl2-2.0.1-5.fc44.x86_64	BSD-3-Clause AND LGPL-2.1-or-later	libnsl2-2.0.1-5.fc44.src.rpm
+liboeffis-1.6.0-2.fc44.x86_64	MIT	libei-1.6.0-2.fc44.src.rpm
+libogg-1.3.6-2.fc44.x86_64	BSD-3-Clause	libogg-1.3.6-2.fc44.src.rpm
+libogg-devel-1.3.6-2.fc44.x86_64	BSD-3-Clause	libogg-1.3.6-2.fc44.src.rpm
+libopenjph-0.25.3-3.fc44.x86_64	BSD-2-Clause	openjph-0.25.3-3.fc44.src.rpm
+libopenmpt-0.8.9-1.fc44.x86_64	BSD-3-Clause	libopenmpt-0.8.9-1.fc44.src.rpm
+libosinfo-1.12.0-5.fc44.x86_64	LGPL-2.1-or-later	libosinfo-1.12.0-5.fc44.src.rpm
+libpciaccess-0.16-17.fc44.x86_64	HPND AND MIT	libpciaccess-0.16-17.fc44.src.rpm
+libpciaccess-devel-0.16-17.fc44.x86_64	HPND AND MIT	libpciaccess-0.16-17.fc44.src.rpm
+libpkgconf-2.5.1-1.fc44.x86_64	ISC AND BSD-4-Clause AND BSD-2-Clause AND pkgconf AND MIT	pkgconf-2.5.1-1.fc44.src.rpm
+libplist-2.7.0-1.fc44.x86_64	LGPL-2.0-or-later	libplist-2.7.0-1.fc44.src.rpm
+libpng-1.6.58-1.fc44.x86_64	zlib	libpng-1.6.58-1.fc44.src.rpm
+libpng-devel-1.6.58-1.fc44.x86_64	zlib	libpng-1.6.58-1.fc44.src.rpm
+libproxy-0.5.12-2.fc44.x86_64	LGPL-2.1-or-later	libproxy-0.5.12-2.fc44.src.rpm
+libpsl-0.21.5-7.fc44.x86_64	MIT	libpsl-0.21.5-7.fc44.src.rpm
+libpsl-devel-0.21.5-7.fc44.x86_64	MIT	libpsl-0.21.5-7.fc44.src.rpm
+libpwquality-1.4.5-15.fc44.x86_64	BSD-3-Clause OR GPL-2.0-or-later	libpwquality-1.4.5-15.fc44.src.rpm
+librabbitmq-0.18.0-1.fc44.x86_64	MIT	librabbitmq-0.18.0-1.fc44.src.rpm
+librepo-1.21.2-1.fc44.x86_64	LGPL-2.1-or-later	librepo-1.21.2-1.fc44.src.rpm
+librist-0.2.11-1.fc44.x86_64	BSD-2-Clause and ISC	librist-0.2.11-1.fc44.src.rpm
+librsvg2-2.62.4-1.fc44.x86_64	LGPL-2.1-or-later AND Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 AND Unicode-3.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)	librsvg2-2.62.4-1.fc44.src.rpm
+librsvg2-devel-2.62.4-1.fc44.x86_64	LGPL-2.1-or-later AND Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 AND Unicode-3.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)	librsvg2-2.62.4-1.fc44.src.rpm
+libsbc-2.1-2.fc44.x86_64	GPL-2.0-only AND LGPL-2.1-or-later	sbc-2.1-2.fc44.src.rpm
+libseat-0.9.3-1.fc44.x86_64	MIT	seatd-0.9.3-1.fc44.src.rpm
+libseccomp-2.6.1-2.fc44.x86_64	LGPL-2.1-only	libseccomp-2.6.1-2.fc44.src.rpm
+libseccomp-devel-2.6.1-2.fc44.x86_64	LGPL-2.1-only	libseccomp-2.6.1-2.fc44.src.rpm
+libselinux-3.11-2.fc44.x86_64	LicenseRef-Fedora-Public-Domain	libselinux-3.11-2.fc44.src.rpm
+libselinux-devel-3.11-2.fc44.x86_64	LicenseRef-Fedora-Public-Domain	libselinux-3.11-2.fc44.src.rpm
+libsemanage-3.11-1.fc44.x86_64	LGPL-2.1-or-later	libsemanage-3.11-1.fc44.src.rpm
+libsepol-3.11-1.fc44.x86_64	LGPL-2.1-or-later	libsepol-3.11-1.fc44.src.rpm
+libsepol-devel-3.11-1.fc44.x86_64	LGPL-2.1-or-later	libsepol-3.11-1.fc44.src.rpm
+libsigc++20-2.12.2-1.fc44.x86_64	LGPL-2.1-or-later	libsigc++20-2.12.2-1.fc44.src.rpm
+libsmartcols-2.41.6-1.fc44.x86_64	LGPL-2.1-or-later	util-linux-2.41.6-1.fc44.src.rpm
+libsmbclient-4.24.7-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later	samba-4.24.7-1.fc44.src.rpm
+libsndfile-1.2.2-11.fc44.x86_64	LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause	libsndfile-1.2.2-11.fc44.src.rpm
+libsodium-1.0.22-1.fc44.x86_64	ISC AND BSD-2-Clause AND CC0-1.0	libsodium-1.0.22-1.fc44.src.rpm
+libsolv-0.7.40-2.fc44.x86_64	BSD-3-Clause	libsolv-0.7.40-2.fc44.src.rpm
+libsoup-2.74.3-10.fc44.x86_64	LGPL-2.0-only	libsoup-2.74.3-10.fc44.src.rpm
+libsoup-devel-2.74.3-10.fc44.x86_64	LGPL-2.0-only	libsoup-2.74.3-10.fc44.src.rpm
+libsoup3-3.6.6-10.fc44.x86_64	LGPL-2.0-or-later AND LGPL-2.1-or-later	libsoup3-3.6.6-10.fc44.src.rpm
+libssh-0.12.2-1.fc44.x86_64	LGPL-2.1-or-later	libssh-0.12.2-1.fc44.src.rpm
+libssh-config-0.12.2-1.fc44.noarch	LGPL-2.1-or-later	libssh-0.12.2-1.fc44.src.rpm
+libssh2-1.11.1-9.fc44.x86_64	BSD-3-Clause	libssh2-1.11.1-9.fc44.src.rpm
+libstdc++-16.2.1-3.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel	gcc-16.2.1-3.fc44.src.rpm
+libstdc++-devel-16.2.1-3.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel	gcc-16.2.1-3.fc44.src.rpm
+libstemmer-3.0.1-11.fc44.x86_64	BSD-3-Clause	snowball-3.0.1-11.fc44.src.rpm
+libswresample-free-8.1.3-1.fc44.x86_64	GPL-3.0-or-later	ffmpeg-8.1.3-1.fc44.src.rpm
+libtalloc-2.4.4-1.fc44.x86_64	LGPL-3.0-or-later	libtalloc-2.4.4-1.fc44.src.rpm
+libtasn1-4.21.0-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-2.1-or-later	libtasn1-4.21.0-1.fc44.src.rpm
+libtdb-1.4.15-1.fc44.x86_64	LGPL-3.0-or-later	libtdb-1.4.15-1.fc44.src.rpm
+libtevent-0.17.1-4.fc44.x86_64	LGPL-3.0-or-later	libtevent-0.17.1-4.fc44.src.rpm
+libtextstyle-0.26-5.fc44.x86_64	GPL-3.0-or-later	gettext-0.26-5.fc44.src.rpm
+libthai-0.1.30-2.fc44.x86_64	LGPL-2.1-or-later	libthai-0.1.30-2.fc44.src.rpm
+libthai-devel-0.1.30-2.fc44.x86_64	LGPL-2.1-or-later	libthai-0.1.30-2.fc44.src.rpm
+libtheora-1.1.1-41.fc44.x86_64	BSD-3-Clause	libtheora-1.1.1-41.fc44.src.rpm
+libtiff-4.7.2-1.fc44.x86_64	libtiff	libtiff-4.7.2-1.fc44.src.rpm
+libtinysparql-3.11.1-1.fc44.x86_64	LGPL-2.1-or-later	tinysparql-3.11.1-1.fc44.src.rpm
+libtirpc-1.3.8-0.fc44.x86_64	SISSL AND BSD-3-Clause	libtirpc-1.3.8-0.fc44.src.rpm
+libtool-ltdl-2.5.4-10.fc44.x86_64	LGPLv2+	libtool-2.5.4-10.fc44.src.rpm
+libudfread-1.2.0-3.fc44.x86_64	LGPL-2.0-or-later	libudfread-1.2.0-3.fc44.src.rpm
+libunistring-1.1-11.fc44.x86_64	GPL-2.0-or-later OR LGPL-3.0-or-later	libunistring-1.1-11.fc44.src.rpm
+libunwind-1.8.3-4.fc44.x86_64	MIT	libunwind-1.8.3-4.fc44.src.rpm
+libusb1-1.0.30-1.fc44.x86_64	LGPL-2.1-or-later	libusb1-1.0.30-1.fc44.src.rpm
+libusbmuxd-2.1.1-1.fc44.x86_64	LGPL-2.0-or-later AND GPL-2.0-or-later	libusbmuxd-2.1.1-1.fc44.src.rpm
+libuuid-2.41.6-1.fc44.x86_64	BSD-3-Clause	util-linux-2.41.6-1.fc44.src.rpm
+libuv-1.52.1-2.fc44.x86_64	MIT AND CC-BY-4.0 AND ISC AND BSD-2-Clause	libuv-1.52.1-2.fc44.src.rpm
+libv4l-1.32.0-3.fc44.x86_64	LGPL-2.1-or-later AND GPL-2.0-or-later AND IJG-short AND BSD-2-Clause	v4l-utils-1.32.0-3.fc44.src.rpm
+libva-2.23.0-3.fc44.x86_64	MIT AND HPND-sell-variant AND ICU	libva-2.23.0-3.fc44.src.rpm
+libva-devel-2.23.0-3.fc44.x86_64	MIT AND HPND-sell-variant AND ICU	libva-2.23.0-3.fc44.src.rpm
+libva-utils-2.23.0-2.fc44.x86_64	LicenseRef-Callaway-MIT AND LicenseRef-Callaway-BSD	libva-utils-2.23.0-2.fc44.src.rpm
+libvdpau-1.5-11.fc44.x86_64	MIT	libvdpau-1.5-11.fc44.src.rpm
+libverto-0.3.2-12.fc44.x86_64	MIT	libverto-0.3.2-12.fc44.src.rpm
+libvisual-0.4.2-4.fc44.x86_64	LGPL-2.1-or-later	libvisual-0.4.2-4.fc44.src.rpm
+libvmaf-3.0.0-5.fc44.x86_64	BSD-2-Clause-Patent	vmaf-3.0.0-5.fc44.src.rpm
+libvmaf-devel-3.0.0-5.fc44.x86_64	BSD-2-Clause-Patent	vmaf-3.0.0-5.fc44.src.rpm
+libvorbis-1.3.7-14.fc44.x86_64	BSD-3-Clause	libvorbis-1.3.7-14.fc44.src.rpm
+libvpl-2.17.0-1.fc44.x86_64	MIT	libvpl-2.17.0-1.fc44.src.rpm
+libvpl-devel-2.17.0-1.fc44.x86_64	MIT	libvpl-2.17.0-1.fc44.src.rpm
+libvpx-1.15.0-5.fc44.x86_64	BSD-3-Clause	libvpx-1.15.0-5.fc44.src.rpm
+libwacom-2.19.0-1.fc44.x86_64	HPND	libwacom-2.19.0-1.fc44.src.rpm
+libwacom-data-2.19.0-1.fc44.noarch	HPND	libwacom-2.19.0-1.fc44.src.rpm
+libwayland-client-1.26.0-1.fc44.x86_64	MIT	wayland-1.26.0-1.fc44.src.rpm
+libwayland-cursor-1.26.0-1.fc44.x86_64	MIT	wayland-1.26.0-1.fc44.src.rpm
+libwayland-egl-1.26.0-1.fc44.x86_64	MIT	wayland-1.26.0-1.fc44.src.rpm
+libwayland-server-1.26.0-1.fc44.x86_64	MIT	wayland-1.26.0-1.fc44.src.rpm
+libwbclient-4.24.7-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later	samba-4.24.7-1.fc44.src.rpm
+libwebp-1.6.0-3.fc44.x86_64	Apache-2.0 AND BSD-3-Clause WITH AdditionRef-WebM-patent-license AND BSD-3-Clause AND FSFULLRWD	libwebp-1.6.0-3.fc44.src.rpm
+libxcb-1.17.0-7.fc44.x86_64	X11	libxcb-1.17.0-7.fc44.src.rpm
+libxcb-devel-1.17.0-7.fc44.x86_64	X11	libxcb-1.17.0-7.fc44.src.rpm
+libxcrypt-4.5.2-3.fc44.x86_64	LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND BSD-2-Clause-FreeBSD AND 0BSD AND CC0-1.0 AND LicenseRef-Fedora-Public-Domain	libxcrypt-4.5.2-3.fc44.src.rpm
+libxcrypt-devel-4.5.2-3.fc44.x86_64	LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND BSD-2-Clause-FreeBSD AND 0BSD AND CC0-1.0 AND LicenseRef-Fedora-Public-Domain	libxcrypt-4.5.2-3.fc44.src.rpm
+libxcvt-0.1.2-11.fc44.x86_64	MIT AND HPND-sell-variant	libxcvt-0.1.2-11.fc44.src.rpm
+libxkbcommon-1.13.1-2.fc44.x86_64	MIT AND X11 AND MIT-CMU	libxkbcommon-1.13.1-2.fc44.src.rpm
+libxkbcommon-x11-1.13.1-2.fc44.x86_64	MIT AND X11 AND MIT-CMU	libxkbcommon-1.13.1-2.fc44.src.rpm
+libxkbfile-1.1.3-5.fc44.x86_64	MIT-open-group AND HPND AND SMLNJ	libxkbfile-1.1.3-5.fc44.src.rpm
+libxml2-2.12.10-6.fc44.x86_64	MIT AND ISC-Veillard AND W3C	libxml2-2.12.10-6.fc44.src.rpm
+libxml2-devel-2.12.10-6.fc44.x86_64	MIT AND ISC-Veillard AND W3C	libxml2-2.12.10-6.fc44.src.rpm
+libxshmfence-1.3.2-8.fc44.x86_64	HPND-sell-variant	libxshmfence-1.3.2-8.fc44.src.rpm
+libxslt-1.1.43-6.fc44.x86_64	MIT	libxslt-1.1.43-6.fc44.src.rpm
+libyaml-0.2.5-18.fc44.x86_64	MIT	libyaml-0.2.5-18.fc44.src.rpm
+libyuv-0-0.61.20260213git6067afd.fc44.x86_64	BSD-3-Clause	libyuv-0-0.61.20260213git6067afd.fc44.src.rpm
+libzip-1.11.4-3.fc44.x86_64	BSD-3-Clause	libzip-1.11.4-3.fc44.src.rpm
+libzstd-1.5.7-5.fc44.x86_64	BSD-3-Clause OR GPL-2.0-only	zstd-1.5.7-5.fc44.src.rpm
+llhttp-9.3.1-1.fc44.x86_64	MIT	llhttp-9.3.1-1.fc44.src.rpm
+llvm-filesystem-22.1.8-4.fc44.x86_64	Apache-2.0 WITH LLVM-exception OR NCSA	llvm-22.1.8-4.fc44.src.rpm
+llvm-libs-22.1.8-4.fc44.x86_64	Apache-2.0 WITH LLVM-exception OR NCSA	llvm-22.1.8-4.fc44.src.rpm
+lm_sensors-libs-3.6.0-24.fc44.x86_64	LGPL-2.1-or-later	lm_sensors-3.6.0-24.fc44.src.rpm
+lmdb-libs-0.9.34-2.fc44.x86_64	OLDAP-2.8	lmdb-0.9.34-2.fc44.src.rpm
+localsearch-3.11.2-1.fc44.x86_64	GPL-2.0-or-later AND LGPL-2.1-or-later	localsearch-3.11.2-1.fc44.src.rpm
+logrotate-3.22.0-5.fc44.x86_64	GPL-2.0-or-later	logrotate-3.22.0-5.fc44.src.rpm
+lpcnetfreedv-0.5-10.fc44.x86_64	LicenseRef-Callaway-BSD	lpcnetfreedv-0.5-10.fc44.src.rpm
+lttng-ust-2.14.0-5.fc44.x86_64	LGPL-2.1-only AND MIT AND GPL-2.0-only AND BSD-3-Clause AND BSD-2-Clause	lttng-ust-2.14.0-5.fc44.src.rpm
+lua-libs-5.4.8-5.fc44.x86_64	MIT	lua-5.4.8-5.fc44.src.rpm
+luajit-2.1.1767980792-1.fc44.x86_64	MIT	luajit-2.1.1767980792-1.fc44.src.rpm
+lz4-libs-1.10.0-4.fc44.x86_64	GPL-2.0-or-later AND BSD-2-Clause	lz4-1.10.0-4.fc44.src.rpm
+lzo-2.10-16.fc44.x86_64	gpl-2.0-or-later	lzo-2.10-16.fc44.src.rpm
+lzo-devel-2.10-16.fc44.x86_64	gpl-2.0-or-later	lzo-2.10-16.fc44.src.rpm
+lzo-minilzo-2.10-16.fc44.x86_64	gpl-2.0-or-later	lzo-2.10-16.fc44.src.rpm
+m4-1.4.21-1.fc44.x86_64	GPL-3.0-or-later AND GFDL-1.3-or-later AND FSFULLR AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception AND GPL-2.0-or-later WITH Autoconf-exception-generic AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND MIT	m4-1.4.21-1.fc44.src.rpm
+madan-fonts-2.000-43.fc44.noarch	GPL-1.0-or-later	madan-fonts-2.000-43.fc44.src.rpm
+make-4.4.1-12.fc44.x86_64	GPL-3.0-or-later AND LGPL-2.1-or-later AND GFDL-1.3-or-later AND FSFULLR	make-4.4.1-12.fc44.src.rpm
+mako-1.11.0-1.fc44.x86_64	MIT	mako-1.11.0-1.fc44.src.rpm
+mangohud-0.8.3~rc1-2.fc44.x86_64	MIT	mangohud-0.8.3~rc1-2.fc44.src.rpm
+mesa-dri-drivers-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-26.2.5-1.fc44.src.rpm
+mesa-filesystem-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-26.2.5-1.fc44.src.rpm
+mesa-libEGL-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-26.2.5-1.fc44.src.rpm
+mesa-libEGL-devel-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-26.2.5-1.fc44.src.rpm
+mesa-libGL-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-26.2.5-1.fc44.src.rpm
+mesa-libGL-devel-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-26.2.5-1.fc44.src.rpm
+mesa-libGLU-9.0.3-8.fc44.x86_64	X11	mesa-libGLU-9.0.3-8.fc44.src.rpm
+mesa-libGLU-devel-9.0.3-8.fc44.x86_64	X11	mesa-libGLU-9.0.3-8.fc44.src.rpm
+mesa-libgbm-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-26.2.5-1.fc44.src.rpm
+mesa-libgbm-devel-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-26.2.5-1.fc44.src.rpm
+mesa-va-drivers-freeworld-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-freeworld-26.2.5-1.fc44.src.rpm
+mesa-vulkan-drivers-26.2.5-1.fc44.x86_64	MIT AND BSD-3-Clause AND SGI-B-2.0	mesa-26.2.5-1.fc44.src.rpm
+meson-1.11.2-1.fc44.noarch	Apache-2.0	meson-1.11.2-1.fc44.src.rpm
+mpdecimal-4.0.1-3.fc44.x86_64	BSD-2-Clause	mpdecimal-4.0.1-3.fc44.src.rpm
+mpfr-4.2.2-3.fc44.x86_64	LGPL-3.0-or-later	mpfr-4.2.2-3.fc44.src.rpm
+mpg123-libs-1.32.10-3.fc44.x86_64	GPL-2.0-or-later	mpg123-1.32.10-3.fc44.src.rpm
+mtdev-1.1.6-12.fc44.x86_64	MIT	mtdev-1.1.6-12.fc44.src.rpm
+nano-8.7.1-2.fc44.x86_64	GPL-3.0-or-later	nano-8.7.1-2.fc44.src.rpm
+nasm-3.02-1.fc44.x86_64	BSD-2-Clause	nasm-3.02-1.fc44.src.rpm
+ncurses-6.6-1.fc44.x86_64	MIT-open-group	ncurses-6.6-1.fc44.src.rpm
+ncurses-base-6.6-1.fc44.noarch	MIT-open-group	ncurses-6.6-1.fc44.src.rpm
+ncurses-libs-6.6-1.fc44.x86_64	MIT-open-group	ncurses-6.6-1.fc44.src.rpm
+nettle-3.10.1-3.fc44.x86_64	LGPL-3.0-or-later OR GPL-2.0-or-later	nettle-3.10.1-3.fc44.src.rpm
+ngtcp2-1.22.1-1.fc44.x86_64	MIT	ngtcp2-1.22.1-1.fc44.src.rpm
+ngtcp2-crypto-gnutls-1.22.1-1.fc44.x86_64	MIT	ngtcp2-1.22.1-1.fc44.src.rpm
+ngtcp2-crypto-ossl-1.22.1-1.fc44.x86_64	MIT	ngtcp2-1.22.1-1.fc44.src.rpm
+ninja-build-1.13.2-2.fc44.x86_64	Apache-2.0	ninja-build-1.13.2-2.fc44.src.rpm
+npth-1.8-4.fc44.x86_64	LGPL-2.1-or-later	npth-1.8-4.fc44.src.rpm
+nspr-4.39.0-7.fc44.x86_64	MPL-2.0	nss-3.131.0-1.fc44.src.rpm
+nss-3.131.0-1.fc44.x86_64	MPL-2.0	nss-3.131.0-1.fc44.src.rpm
+nss-softokn-3.131.0-1.fc44.x86_64	MPL-2.0	nss-3.131.0-1.fc44.src.rpm
+nss-softokn-freebl-3.131.0-1.fc44.x86_64	MPL-2.0	nss-3.131.0-1.fc44.src.rpm
+nss-sysinit-3.131.0-1.fc44.x86_64	MPL-2.0	nss-3.131.0-1.fc44.src.rpm
+nss-util-3.131.0-1.fc44.x86_64	MPL-2.0	nss-3.131.0-1.fc44.src.rpm
+numactl-libs-2.0.19-4.fc44.x86_64	LGPL-2.1-only and GPL-2.0-only	numactl-2.0.19-4.fc44.src.rpm
+oniguruma-6.9.10-4.fc44.x86_64	BSD-2-Clause	oniguruma-6.9.10-4.fc44.src.rpm
+openapv-libs-0.2.1.2-1.fc44.x86_64	BSD-3-Clause	openapv-0.2.1.2-1.fc44.src.rpm
+opencore-amr-0.1.6-10.fc44.x86_64	Apache-2.0	opencore-amr-0.1.6-10.fc44.src.rpm
+openh264-2.6.0-3.fc44.x86_64	BSD-2-Clause	openh264-2.6.0-3.fc44.src.rpm
+openjpeg-2.5.4-3.fc44.x86_64	BSD-2-Clause AND MIT	openjpeg-2.5.4-3.fc44.src.rpm
+openjpeg-devel-2.5.4-3.fc44.x86_64	BSD-2-Clause AND MIT	openjpeg-2.5.4-3.fc44.src.rpm
+openjpeg-tools-2.5.4-3.fc44.x86_64	BSD-2-Clause AND MIT	openjpeg-2.5.4-3.fc44.src.rpm
+openldap-2.6.15-1.fc44.x86_64	OLDAP-2.8	openldap-2.6.15-1.fc44.src.rpm
+openpgm-5.3.128-6.fc44.x86_64	LGPL-2.1-or-later	openpgm-5.3.128-6.fc44.src.rpm
+openssh-10.2p1-16.fc44.x86_64	BSD-3-Clause AND BSD-2-Clause AND ISC AND SSH-OpenSSH AND ssh-keyscan AND snprintf AND LicenseRef-Fedora-Public-Domain AND X11-distribute-modifications-variant	openssh-10.2p1-16.fc44.src.rpm
+openssh-clients-10.2p1-16.fc44.x86_64	BSD-3-Clause AND BSD-2-Clause AND ISC AND SSH-OpenSSH AND ssh-keyscan AND snprintf AND LicenseRef-Fedora-Public-Domain AND X11-distribute-modifications-variant	openssh-10.2p1-16.fc44.src.rpm
+openssl-libs-3.5.9-1.fc44.x86_64	Apache-2.0	openssl-3.5.9-1.fc44.src.rpm
+openvr-api-2.12.14-2.fc44.x86_64	BSD-3-Clause	openvr-2.12.14-2.fc44.src.rpm
+opus-1.6-2.fc44.x86_64	BSD-3-Clause AND BSD-2-Clause	opus-1.6-2.fc44.src.rpm
+opus-devel-1.6-2.fc44.x86_64	BSD-3-Clause AND BSD-2-Clause	opus-1.6-2.fc44.src.rpm
+orc-0.4.41-3.fc44.x86_64	BSD-2-Clause AND BSD-3-Clause	orc-0.4.41-3.fc44.src.rpm
+osinfo-db-20251212-1.fc44.noarch	GPL-2.0-or-later	osinfo-db-20251212-1.fc44.src.rpm
+osinfo-db-tools-1.12.0-5.fc44.x86_64	GPL-2.0-or-later	osinfo-db-tools-1.12.0-5.fc44.src.rpm
+p11-kit-0.26.5-1.fc44.x86_64	BSD-3-Clause	p11-kit-0.26.5-1.fc44.src.rpm
+p11-kit-trust-0.26.5-1.fc44.x86_64	BSD-3-Clause	p11-kit-0.26.5-1.fc44.src.rpm
+paktype-naskh-basic-fonts-7.0-4.20231228.fc44.noarch	GPL-2.0-only WITH Font-exception-2.0	paktype-naskh-basic-fonts-7.0-4.20231228.fc44.src.rpm
+pam-1.7.2-2.fc44.x86_64	BSD-3-Clause AND GPL-2.0-or-later	pam-1.7.2-2.fc44.src.rpm
+pam-libs-1.7.2-2.fc44.x86_64	BSD-3-Clause AND GPL-2.0-or-later	pam-1.7.2-2.fc44.src.rpm
+pango-1.57.1-1.fc44.x86_64	LGPL-2.0-or-later	pango-1.57.1-1.fc44.src.rpm
+pango-devel-1.57.1-1.fc44.x86_64	LGPL-2.0-or-later	pango-1.57.1-1.fc44.src.rpm
+pangomm-2.46.4-5.fc44.x86_64	LGPL-2.1-or-later AND GPL-2.0-only	pangomm-2.46.4-5.fc44.src.rpm
+pciutils-libs-3.15.0-1.fc44.x86_64	GPL-2.0-or-later	pciutils-3.15.0-1.fc44.src.rpm
+pcre2-10.47-1.fc44.1.x86_64	BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later	pcre2-10.47-1.fc44.1.src.rpm
+pcre2-devel-10.47-1.fc44.1.x86_64	BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later	pcre2-10.47-1.fc44.1.src.rpm
+pcre2-syntax-10.47-1.fc44.1.noarch	BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later	pcre2-10.47-1.fc44.1.src.rpm
+pcre2-utf16-10.47-1.fc44.1.x86_64	BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later	pcre2-10.47-1.fc44.1.src.rpm
+pcre2-utf32-10.47-1.fc44.1.x86_64	BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later	pcre2-10.47-1.fc44.1.src.rpm
+perl-AutoLoader-5.74-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-B-1.89-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-Carp-1.54-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Carp-1.54-521.fc44.src.rpm
+perl-Class-Struct-0.68-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-Data-Dumper-2.192-523.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Data-Dumper-2.192-523.fc44.src.rpm
+perl-Digest-1.20-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Digest-1.20-521.fc44.src.rpm
+perl-Digest-MD5-2.59-521.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Digest-MD5-2.59-521.fc44.src.rpm
+perl-DynaLoader-1.57-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-Encode-3.21-521.fc44.x86_64	(GPL-1.0-or-later OR Artistic-1.0-Perl) AND Artistic-2.0	perl-Encode-3.21-521.fc44.src.rpm
+perl-Errno-1.38-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-Error-0.17030-3.fc44.noarch	(GPL-1.0-or-later OR Artistic-1.0-Perl) AND X11	perl-Error-0.17030-3.fc44.src.rpm
+perl-Exporter-5.79-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Exporter-5.79-521.fc44.src.rpm
+perl-Fcntl-1.20-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-File-Basename-2.86-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-File-Compare-1.100.800-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-File-Copy-2.41-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-File-Find-1.44-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-File-Path-2.18-522.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-File-Path-2.18-522.fc44.src.rpm
+perl-File-Temp-0.231.200-2.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-File-Temp-0.231.200-2.fc44.src.rpm
+perl-File-stat-1.14-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-FileHandle-2.05-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-Getopt-Long-2.58-521.fc44.noarch	GPL-2.0-or-later OR Artistic-1.0-Perl	perl-Getopt-Long-2.58-521.fc44.src.rpm
+perl-Getopt-Std-1.14-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-Git-2.56.0-1.fc44.noarch	BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT	git-2.56.0-1.fc44.src.rpm
+perl-HTTP-Tiny-0.096-1.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-HTTP-Tiny-0.096-1.fc44.src.rpm
+perl-IO-1.55-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-IO-Socket-IP-0.43-522.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-IO-Socket-IP-0.43-522.fc44.src.rpm
+perl-IO-Socket-SSL-2.098-2.fc44.noarch	(GPL-1.0-or-later OR Artistic-1.0-Perl) AND MPL-2.0	perl-IO-Socket-SSL-2.098-2.fc44.src.rpm
+perl-IPC-Open3-1.24-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-MIME-Base32-1.303-25.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-MIME-Base32-1.303-25.fc44.src.rpm
+perl-MIME-Base64-3.16-521.fc44.x86_64	(GPL-1.0-or-later OR Artistic-1.0-Perl) AND metamail	perl-MIME-Base64-3.16-521.fc44.src.rpm
+perl-NDBM_File-1.18-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-Net-SSLeay-1.94-12.fc44.x86_64	Artistic-2.0	perl-Net-SSLeay-1.94-12.fc44.src.rpm
+perl-POSIX-2.23-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-PathTools-3.94-521.fc44.x86_64	( GPL-1.0-or-later OR Artistic-1.0-Perl ) AND BSD-3-Clause	perl-PathTools-3.94-521.fc44.src.rpm
+perl-Pod-Escapes-1.07-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Pod-Escapes-1.07-521.fc44.src.rpm
+perl-Pod-Perldoc-3.28.01-522.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Pod-Perldoc-3.28.01-522.fc44.src.rpm
+perl-Pod-Simple-3.47-4.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Pod-Simple-3.47-4.fc44.src.rpm
+perl-Pod-Usage-2.05-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Pod-Usage-2.05-521.fc44.src.rpm
+perl-Scalar-List-Utils-1.70-2.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Scalar-List-Utils-1.70-2.fc44.src.rpm
+perl-SelectSaver-1.02-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-Socket-2.043-1.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Socket-2.043-1.fc44.src.rpm
+perl-Storable-3.37-522.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Storable-3.37-522.fc44.src.rpm
+perl-Symbol-1.09-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-Term-ANSIColor-5.01-522.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Term-ANSIColor-5.01-522.fc44.src.rpm
+perl-Term-Cap-1.18-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Term-Cap-1.18-521.fc44.src.rpm
+perl-TermReadKey-2.38-27.fc44.x86_64	TermReadKey AND (GPL-1.0-or-later OR Artistic-1.0-Perl)	perl-TermReadKey-2.38-27.fc44.src.rpm
+perl-Text-ParseWords-3.31-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Text-ParseWords-3.31-521.fc44.src.rpm
+perl-Text-Tabs+Wrap-2024.001-521.fc44.noarch	TTWL	perl-Text-Tabs+Wrap-2024.001-521.fc44.src.rpm
+perl-Thread-Queue-3.14-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Thread-Queue-3.14-521.fc44.src.rpm
+perl-Time-HiRes-1.9778-521.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Time-HiRes-1.9778-521.fc44.src.rpm
+perl-Time-Local-1.350-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Time-Local-1.350-521.fc44.src.rpm
+perl-URI-5.36-1.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-URI-5.36-1.fc44.src.rpm
+perl-Unicode-Normalize-1.32-521.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-Unicode-Normalize-1.32-521.fc44.src.rpm
+perl-base-2.27-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-constant-1.33-522.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-constant-1.33-522.fc44.src.rpm
+perl-if-0.61.000-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-interpreter-5.42.3-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-lib-0.65-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-libnet-3.15-522.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-libnet-3.15-522.fc44.src.rpm
+perl-libs-5.42.3-525.fc44.x86_64	(GPL-1.0-or-later OR Artistic-1.0-Perl) AND Martin-Birgmeier AND Spencer-86 AND MIT AND Unicode-3.0 AND LicenseRef-Fedora-Public-Domain	perl-5.42.3-525.fc44.src.rpm
+perl-locale-1.13-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-mro-1.29-525.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-overload-1.40-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-overloading-0.02-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+perl-parent-0.244-521.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-parent-0.244-521.fc44.src.rpm
+perl-podlators-6.0.2-522.fc44.noarch	(GPL-1.0-or-later OR Artistic-1.0-Perl) AND FSFAP	perl-podlators-6.0.2-522.fc44.src.rpm
+perl-threads-2.43-521.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-threads-2.43-521.fc44.src.rpm
+perl-threads-shared-1.70-521.fc44.x86_64	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-threads-shared-1.70-521.fc44.src.rpm
+perl-vars-1.05-525.fc44.noarch	GPL-1.0-or-later OR Artistic-1.0-Perl	perl-5.42.3-525.fc44.src.rpm
+pipewire-1.6.9-1.fc44.x86_64	MIT	pipewire-1.6.9-1.fc44.src.rpm
+pipewire-alsa-1.6.9-1.fc44.x86_64	MIT	pipewire-1.6.9-1.fc44.src.rpm
+pipewire-jack-audio-connection-kit-1.6.9-1.fc44.x86_64	MIT	pipewire-1.6.9-1.fc44.src.rpm
+pipewire-jack-audio-connection-kit-libs-1.6.9-1.fc44.x86_64	MIT	pipewire-1.6.9-1.fc44.src.rpm
+pipewire-libs-1.6.9-1.fc44.x86_64	MIT AND GPL-2.0-or-later AND BSD-2-Clause AND LGPL-2.0-or-later	pipewire-1.6.9-1.fc44.src.rpm
+pipewire-plugin-libcamera-1.6.9-1.fc44.x86_64	MIT	pipewire-1.6.9-1.fc44.src.rpm
+pixman-0.46.2-3.fc44.x86_64	MIT	pixman-0.46.2-3.fc44.src.rpm
+pixman-devel-0.46.2-3.fc44.x86_64	MIT	pixman-0.46.2-3.fc44.src.rpm
+pkgconf-2.5.1-1.fc44.x86_64	ISC AND BSD-4-Clause AND BSD-2-Clause AND pkgconf AND MIT	pkgconf-2.5.1-1.fc44.src.rpm
+pkgconf-m4-2.5.1-1.fc44.noarch	GPL-2.0-or-later WITH Autoconf-exception-generic	pkgconf-2.5.1-1.fc44.src.rpm
+pkgconf-pkg-config-2.5.1-1.fc44.x86_64	ISC AND BSD-4-Clause AND BSD-2-Clause AND pkgconf AND MIT	pkgconf-2.5.1-1.fc44.src.rpm
+playerctl-2.4.1-12.fc44.x86_64	LGPL-3.0-or-later	playerctl-2.4.1-12.fc44.src.rpm
+playerctl-libs-2.4.1-12.fc44.x86_64	LGPL-3.0-or-later	playerctl-2.4.1-12.fc44.src.rpm
+polkit-127-2.fc44.2.x86_64	LGPL-2.0-or-later	polkit-127-2.fc44.2.src.rpm
+polkit-libs-127-2.fc44.2.x86_64	LGPL-2.0-or-later	polkit-127-2.fc44.2.src.rpm
+polkit-pkla-compat-0.1-32.fc44.x86_64	LGPL-2.0-or-later	polkit-pkla-compat-0.1-32.fc44.src.rpm
+poppler-26.01.0-3.fc44.x86_64	(GPL-2.0-only OR GPL-3.0-only) AND GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND MIT	poppler-26.01.0-3.fc44.src.rpm
+poppler-data-0.4.11-11.fc44.noarch	(GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause	poppler-data-0.4.11-11.fc44.src.rpm
+poppler-glib-26.01.0-3.fc44.x86_64	(GPL-2.0-only OR GPL-3.0-only) AND GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND MIT	poppler-26.01.0-3.fc44.src.rpm
+popt-1.19-10.fc44.x86_64	MIT AND LicenseRef-Fedora-Public-Domain	popt-1.19-10.fc44.src.rpm
+procps-ng-4.0.6-1.fc44.x86_64	GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later	procps-ng-4.0.6-1.fc44.src.rpm
+protobuf-c-1.5.2-2.fc44.x86_64	BSD-2-Clause	protobuf-c-1.5.2-2.fc44.src.rpm
+psmisc-23.7-7.fc44.x86_64	GPL-2.0-or-later	psmisc-23.7-7.fc44.src.rpm
+publicsuffix-list-20260116-1.fc44.noarch	MPL-2.0	publicsuffix-list-20260116-1.fc44.src.rpm
+publicsuffix-list-dafsa-20260116-1.fc44.noarch	MPL-2.0	publicsuffix-list-20260116-1.fc44.src.rpm
+pulseaudio-17.0-9.fc44.x86_64	LGPL-2.1-or-later	pulseaudio-17.0-9.fc44.src.rpm
+pulseaudio-libs-17.0-9.fc44.x86_64	LGPL-2.1-or-later	pulseaudio-17.0-9.fc44.src.rpm
+pulseaudio-libs-devel-17.0-9.fc44.x86_64	LGPL-2.1-or-later	pulseaudio-17.0-9.fc44.src.rpm
+pulseaudio-libs-glib2-17.0-9.fc44.x86_64	LGPL-2.1-or-later	pulseaudio-17.0-9.fc44.src.rpm
+pulseaudio-utils-17.0-9.fc44.x86_64	LGPL-2.1-or-later	pulseaudio-17.0-9.fc44.src.rpm
+python-pip-wheel-26.0.1-3.fc44.noarch	MIT AND Python-2.0.1 AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MPL-2.0 AND (Apache-2.0 OR BSD-2-Clause)	python-pip-26.0.1-3.fc44.src.rpm
+python-unversioned-command-3.14.8-1.fc44.noarch	Python-2.0.1	python3.14-3.14.8-1.fc44.src.rpm
+python3-3.14.8-1.fc44.x86_64	Python-2.0.1	python3.14-3.14.8-1.fc44.src.rpm
+python3-dbus-next-0.2.3-18.fc44.noarch	MIT	python-dbus-next-0.2.3-18.fc44.src.rpm
+python3-html2text-2025.4.15-6.fc44.noarch	GPL-3.0-or-later	python-html2text-2025.4.15-6.fc44.src.rpm
+python3-i3ipc-2.2.1-20.fc44.noarch	LicenseRef-Callaway-BSD	python-i3ipc-2.2.1-20.fc44.src.rpm
+python3-libs-3.14.8-1.fc44.x86_64	Python-2.0.1 AND MIT AND BSD-3-Clause AND MIT-CMU AND HPND-SMC AND BSD-2-Clause AND dtoa AND Unicode-3.0	python3.14-3.14.8-1.fc44.src.rpm
+python3-packaging-25.0-8.fc44.noarch	BSD-2-Clause OR Apache-2.0	python-packaging-25.0-8.fc44.src.rpm
+python3-psutil-7.2.2-1.fc44.x86_64	BSD-3-Clause	python-psutil-7.2.2-1.fc44.src.rpm
+python3-setuptools-80.10.2-3.fc44.noarch	MIT AND Apache-2.0 AND (BSD-2-Clause OR Apache-2.0) AND LGPL-3.0-only	python-setuptools-80.10.2-3.fc44.src.rpm
+python3-six-1.17.0-8.fc44.noarch	MIT	python-six-1.17.0-8.fc44.src.rpm
+python3-tenacity-9.1.4-1.fc44.noarch	Apache-2.0	python-tenacity-9.1.4-1.fc44.src.rpm
+python3-xlib-0.33-16.fc44.noarch	LicenseRef-Callaway-LGPLv2+	python-xlib-0.33-16.fc44.src.rpm
+qrencode-libs-4.1.1-12.fc44.x86_64	LicenseRef-Callaway-LGPLv2+	qrencode-4.1.1-12.fc44.src.rpm
+rav1e-libs-0.8.1-3.fc44.x86_64	BSD-2-Clause AND ISC AND MIT AND LicenseRef-BSD-2-Clause-WITH-AdditionRef-AOMPL-1.0 AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (Unlicense OR MIT)	rust-rav1e-0.8.1-3.fc44.src.rpm
+readline-8.3-4.fc44.x86_64	GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-1.3-no-invariants-or-later	readline-8.3-4.fc44.src.rpm
+redhat-display-fonts-4.1.0-3.fc44.noarch	OFL-1.1-RFN AND CC-BY-SA-4.0	redhat-fonts-4.1.0-3.fc44.src.rpm
+redhat-text-fonts-4.1.0-3.fc44.noarch	OFL-1.1-RFN AND CC-BY-SA-4.0	redhat-fonts-4.1.0-3.fc44.src.rpm
+rhash-1.4.5-4.fc44.x86_64	MIT	rhash-1.4.5-4.fc44.src.rpm
+ripgrep-15.2.0-1.fc44.x86_64	(Unlicense OR MIT) AND BSD-3-Clause AND MIT AND Unicode-DFS-2016 AND (MIT OR Apache-2.0)	rust-ripgrep-15.2.0-1.fc44.src.rpm
+rit-meera-new-fonts-1.6.2-5.fc44.noarch	OFL-1.1	rit-meera-new-fonts-1.6.2-5.fc44.src.rpm
+rit-rachana-fonts-1.5.2-5.fc44.noarch	OFL-1.1	rit-rachana-fonts-1.5.2-5.fc44.src.rpm
+rootfiles-9.0-6.fc44.noarch	LicenseRef-Not-Copyrightable	rootfiles-9.0-6.fc44.src.rpm
+rpm-6.0.2-1.fc44.x86_64	GPL-2.0-or-later	rpm-6.0.2-1.fc44.src.rpm
+rpm-build-libs-6.0.2-1.fc44.x86_64	GPL-2.0-or-later	rpm-6.0.2-1.fc44.src.rpm
+rpm-libs-6.0.2-1.fc44.x86_64	GPL-2.0-or-later OR LGPL-2.1-or-later	rpm-6.0.2-1.fc44.src.rpm
+rpm-sequoia-1.10.3-1.fc44.x86_64	LGPL-2.0-or-later AND Apache-2.0 AND BSD-3-Clause AND BSL-1.0 AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)	rust-rpm-sequoia-1.10.3-1.fc44.src.rpm
+rpm-sign-libs-6.0.2-1.fc44.x86_64	GPL-2.0-or-later	rpm-6.0.2-1.fc44.src.rpm
+rpmfusion-free-release-44-3.noarch	BSD	rpmfusion-free-release-44-3.src.rpm
+rpmfusion-nonfree-release-44-3.noarch	BSD	rpmfusion-nonfree-release-44-3.src.rpm
+rtkit-0.11-70.fc44.x86_64	GPL-3.0-or-later AND MIT	rtkit-0.11-70.fc44.src.rpm
+samba-client-libs-4.24.7-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later	samba-4.24.7-1.fc44.src.rpm
+samba-common-4.24.7-1.fc44.noarch	GPL-3.0-or-later AND LGPL-3.0-or-later	samba-4.24.7-1.fc44.src.rpm
+samba-core-libs-4.24.7-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later	samba-4.24.7-1.fc44.src.rpm
+samba-ndr-libs-4.24.7-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later	samba-4.24.7-1.fc44.src.rpm
+sdbus-cpp-2.2.1-2.fc44.x86_64	LGPL-2.1-only	sdbus-cpp-2.2.1-2.fc44.src.rpm
+sdl2-compat-2.32.74-1.fc44.x86_64	Zlib	sdl2-compat-2.32.74-1.fc44.src.rpm
+sed-4.9-7.fc44.x86_64	GPL-3.0-or-later	sed-4.9-7.fc44.src.rpm
+setup-2.15.0-28.fc44.noarch	LicenseRef-Fedora-Public-Domain	setup-2.15.0-28.fc44.src.rpm
+shadow-utils-4.19.0-7.fc44.x86_64	BSD-3-Clause AND GPL-2.0-or-later	shadow-utils-4.19.0-7.fc44.src.rpm
+shared-mime-info-2.4-3.fc44.x86_64	GPL-2.0-or-later	shared-mime-info-2.4-3.fc44.src.rpm
+sil-padauk-fonts-3.003-21.fc44.noarch	OFL-1.1	sil-padauk-fonts-3.003-21.fc44.src.rpm
+snappy-1.2.2-4.fc44.x86_64	BSD-3-Clause	snappy-1.2.2-4.fc44.src.rpm
+sound-theme-freedesktop-0.8-31.fc44.noarch	GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.0-or-later AND CC-BY-SA-3.0 AND CC-BY-3.0 AND CC-BY-4.0	sound-theme-freedesktop-0.8-31.fc44.src.rpm
+soxr-0.1.3-21.fc44.x86_64	LGPL-2.1-or-later	soxr-0.1.3-21.fc44.src.rpm
+spandsp-0.0.6-22.fc44.x86_64	LGPL-2.1-only AND GPL-2.0-only	spandsp-0.0.6-22.fc44.src.rpm
+spdlog-1.15.3-4.fc44.x86_64	MIT	spdlog-1.15.3-4.fc44.src.rpm
+speex-1.2.0-21.fc44.x86_64	BSD-3-clause AND TU-Berlin-1.0	speex-1.2.0-21.fc44.src.rpm
+speexdsp-1.2.1-10.fc44.x86_64	BSD-3-Clause	speexdsp-1.2.1-10.fc44.src.rpm
+spirv-tools-libs-2026.1-1.fc44.x86_64	Apache-2.0	spirv-tools-2026.1-1.fc44.src.rpm
+sqlite-3.51.2-2.fc44.x86_64	blessing	sqlite-3.51.2-2.fc44.src.rpm
+sqlite-devel-3.51.2-2.fc44.x86_64	blessing	sqlite-3.51.2-2.fc44.src.rpm
+sqlite-libs-3.51.2-2.fc44.x86_64	blessing	sqlite-3.51.2-2.fc44.src.rpm
+srt-libs-1.5.7-1.fc44.x86_64	MPL-2.0	srt-1.5.7-1.fc44.src.rpm
+stix-fonts-2.13b171-10.fc44.noarch	OFL-1.1	stix-fonts-2.13b171-10.fc44.src.rpm
+sudo-1.9.17-10.p2.fc44.x86_64	ISC	sudo-1.9.17-10.p2.fc44.src.rpm
+supervisor-4.3.0-1.fc44.noarch	BSD-3-Clause AND MIT	supervisor-4.3.0-1.fc44.src.rpm
+svt-av1-libs-3.1.2-2.fc44.x86_64	LicenseRef-BSD-3-Clause-Clear-WITH-AdditionRef-AOMPL-1.0 AND MIT AND ISC AND LicenseRef-Fedora-Public-Domain AND BSD-2-Clause	svt-av1-3.1.2-2.fc44.src.rpm
+sway-1.11-3.fc44.x86_64	MIT	sway-1.11-3.fc44.src.rpm
+sway-config-upstream-1.11-3.fc44.noarch	MIT	sway-1.11-3.fc44.src.rpm
+sway-systemd-0.4.1-4.fc44.noarch	MIT	sway-systemd-0.4.1-4.fc44.src.rpm
+sway-wallpapers-1.11-3.fc44.noarch	CC0-1.0	sway-1.11-3.fc44.src.rpm
+swaybg-1.2.2-1.fc44.x86_64	MIT	swaybg-1.2.2-1.fc44.src.rpm
+swayidle-1.9.0-2.fc44.x86_64	LicenseRef-Callaway-MIT AND LicenseRef-Callaway-LGPLv2+	swayidle-1.9.0-2.fc44.src.rpm
+swaylock-1.8.6-1.fc44.x86_64	MIT	swaylock-1.8.6-1.fc44.src.rpm
+sysprof-capture-devel-50.0-1.fc44.x86_64	BSD-2-Clause-Patent	sysprof-50.0-1.fc44.src.rpm
+systemd-259.10-1.fc44.x86_64	LGPL-2.1-or-later AND MIT AND GPL-2.0-or-later	systemd-259.10-1.fc44.src.rpm
+systemd-devel-259.10-1.fc44.x86_64	LGPL-2.1-or-later AND MIT	systemd-259.10-1.fc44.src.rpm
+systemd-libs-259.10-1.fc44.x86_64	LGPL-2.1-or-later AND MIT	systemd-259.10-1.fc44.src.rpm
+systemd-networkd-259.10-1.fc44.x86_64	LGPL-2.1-or-later	systemd-259.10-1.fc44.src.rpm
+systemd-pam-259.10-1.fc44.x86_64	LGPL-2.1-or-later AND MIT AND GPL-2.0-or-later	systemd-259.10-1.fc44.src.rpm
+systemd-resolved-259.10-1.fc44.x86_64	LGPL-2.1-or-later AND MIT AND GPL-2.0-or-later	systemd-259.10-1.fc44.src.rpm
+systemd-shared-259.10-1.fc44.x86_64	LGPL-2.1-or-later AND MIT	systemd-259.10-1.fc44.src.rpm
+systemd-standalone-sysusers-259.9-1.fc44.x86_64	LGPL-2.1-or-later AND MIT AND GPL-2.0-or-later	systemd-259.9-1.fc44.src.rpm
+systemd-udev-259.10-1.fc44.x86_64	LGPL-2.1-or-later	systemd-259.10-1.fc44.src.rpm
+tar-1.35-9.fc44.x86_64	GPL-3.0-or-later	tar-1.35-9.fc44.src.rpm
+tinysparql-3.11.1-1.fc44.x86_64	GPL-2.0-or-later	tinysparql-3.11.1-1.fc44.src.rpm
+totem-pl-parser-3.26.7-1.fc44.x86_64	LicenseRef-Callaway-LGPLv2+	totem-pl-parser-3.26.7-1.fc44.src.rpm
+tpm2-tss-4.1.3-9.fc44.x86_64	BSD-2-Clause	tpm2-tss-4.1.3-9.fc44.src.rpm
+twolame-libs-0.4.0-9.fc44.x86_64	LGPL-2.1-or-later	twolame-0.4.0-9.fc44.src.rpm
+tzdata-2026e-1.fc44.noarch	LicenseRef-Fedora-Public-Domain AND (GPL-2.0-only WITH ClassPath-exception-2.0)	tzdata-2026e-1.fc44.src.rpm
+uchardet-0.0.8-10.fc44.x86_64	MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.0-or-later	uchardet-0.0.8-10.fc44.src.rpm
+unbound-anchor-1.26.1-1.fc44.x86_64	BSD-3-Clause	unbound-1.26.1-1.fc44.src.rpm
+unbound-libs-1.26.1-1.fc44.x86_64	BSD-3-Clause	unbound-1.26.1-1.fc44.src.rpm
+unzip-6.0-69.fc44.x86_64	Info-ZIP	unzip-6.0-69.fc44.src.rpm
+upower-1.91.5-1.fc44.x86_64	GPL-2.0-or-later	upower-1.91.5-1.fc44.src.rpm
+upower-libs-1.91.5-1.fc44.x86_64	GPL-2.0-or-later	upower-1.91.5-1.fc44.src.rpm
+usbmuxd-1.1.1^20251205git3ded00c-1.fc44.x86_64	GPL-3.0-only OR GPL-2.0-only	usbmuxd-1.1.1^20251205git3ded00c-1.fc44.src.rpm
+utf8proc-2.11.3-2.fc44.x86_64	MIT AND Unicode-DFS-2015	utf8proc-2.11.3-2.fc44.src.rpm
+util-linux-2.41.6-1.fc44.x86_64	GPL-1.0-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND LicenseRef-Fedora-Public-Domain	util-linux-2.41.6-1.fc44.src.rpm
+util-linux-core-2.41.6-1.fc44.x86_64	GPL-2.0-only AND GPL-2.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND LicenseRef-Fedora-Public-Domain	util-linux-2.41.6-1.fc44.src.rpm
+vazirmatn-vf-fonts-33.003-16.fc44.noarch	OFL-1.1	vazirmatn-fonts-33.003-16.fc44.src.rpm
+vim-data-9.2.1202-1.fc44.noarch	Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0 AND Apache-2.0 WITH Swift-exception	vim-9.2.1202-1.fc44.src.rpm
+vim-filesystem-9.2.1202-1.fc44.noarch	Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0 AND Apache-2.0 WITH Swift-exception	vim-9.2.1202-1.fc44.src.rpm
+vim-minimal-9.2.1202-1.fc44.x86_64	Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0 AND Apache-2.0 WITH Swift-exception	vim-9.2.1202-1.fc44.src.rpm
+vo-amrwbenc-0.1.3-24.fc44.x86_64	Apache-2.0	vo-amrwbenc-0.1.3-24.fc44.src.rpm
+vulkan-loader-1.4.341.0-1.fc44.x86_64	Apache-2.0	vulkan-loader-1.4.341.0-1.fc44.src.rpm
+waybar-0.15.0-2.fc44.x86_64	MIT AND BSL-1.0 AND ISC	waybar-0.15.0-2.fc44.src.rpm
+wayland-devel-1.26.0-1.fc44.x86_64	MIT	wayland-1.26.0-1.fc44.src.rpm
+wayland-protocols-devel-1.49-1.fc44.noarch	MIT	wayland-protocols-1.49-1.fc44.src.rpm
+webrtc-audio-processing-2.1-5.fc44.x86_64	BSD-3-Clause	webrtc-audio-processing-2.1-5.fc44.src.rpm
+webrtc-audio-processing1-1.3-11.fc44.x86_64	BSD-3-Clause	webrtc-audio-processing1-1.3-11.fc44.src.rpm
+wget2-2.3.0-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-1.3-or-later	wget2-2.3.0-1.fc44.src.rpm
+wget2-libs-2.3.0-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-1.3-or-later	wget2-2.3.0-1.fc44.src.rpm
+wget2-wget-2.3.0-1.fc44.x86_64	GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-1.3-or-later	wget2-2.3.0-1.fc44.src.rpm
+which-2.25-1.fc44.x86_64	GPL-3.0-only	which-2.25-1.fc44.src.rpm
+wireplumber-0.5.18-1.fc44.x86_64	MIT	wireplumber-0.5.18-1.fc44.src.rpm
+wireplumber-libs-0.5.18-1.fc44.x86_64	MIT	wireplumber-0.5.18-1.fc44.src.rpm
+wlroots-0.20.2-1.fc44.x86_64	MIT	wlroots-0.20.2-1.fc44.src.rpm
+wlroots0.19-0.19.3-1.fc44.x86_64	MIT	wlroots0.19-0.19.3-1.fc44.src.rpm
+wmenu-0.2.0-3.fc44.x86_64	MIT	wmenu-0.2.0-3.fc44.src.rpm
+x265-devel-4.1-4.fc44.x86_64	GPLv2+ and BSD	x265-4.1-4.fc44.src.rpm
+x265-libs-4.1-4.fc44.x86_64	GPLv2+ and BSD	x265-4.1-4.fc44.src.rpm
+xcb-util-errors-1.0.1-7.fc44.x86_64	X11	xcb-util-errors-1.0.1-7.fc44.src.rpm
+xcb-util-renderutil-0.3.10-9.fc44.x86_64	X11-distribute-modifications-variant AND HPND-sell-variant	xcb-util-renderutil-0.3.10-9.fc44.src.rpm
+xcb-util-wm-0.4.2-9.fc44.x86_64	X11-distribute-modifications-variant	xcb-util-wm-0.4.2-9.fc44.src.rpm
+xdg-desktop-portal-1.22.1-1.fc44.x86_64	LGPL-2.1-or-later	xdg-desktop-portal-1.22.1-1.fc44.src.rpm
+xdg-desktop-portal-gtk-1.15.3-3.fc44.x86_64	LGPL-2.0-or-later	xdg-desktop-portal-gtk-1.15.3-3.fc44.src.rpm
+xdg-utils-1.2.1-5.fc44.noarch	MIT	xdg-utils-1.2.1-5.fc44.src.rpm
+xevd-libs-0.5.0-6.fc44.x86_64	BSD-3-Clause	xevd-0.5.0-6.fc44.src.rpm
+xeve-libs-0.5.1-6.fc44.x86_64	BSD-3-Clause	xeve-0.5.1-6.fc44.src.rpm
+xkbcomp-1.5.0-2.fc44.x86_64	MIT-open-group AND HPND-DEC	xkbcomp-1.5.0-2.fc44.src.rpm
+xkeyboard-config-2.47-1.fc44.noarch	HPND AND HPND-sell-variant AND X11 AND X11-distribute-modifications-variant AND MIT AND MIT-open-group AND xkeyboard-config-Zinoviev	xkeyboard-config-2.47-1.fc44.src.rpm
+xml-common-0.6.3-68.fc44.noarch	GPL-1.0-or-later	sgml-common-0.6.3-68.fc44.src.rpm
+xorg-x11-proto-devel-2025.1-2.fc44.noarch	BSD-2-Clause AND HPND AND HPND-sell-variant AND ICU AND MIT AND MIT-open-group AND SGI-B-2.0 AND SMLNJ AND X11 AND X11-distribute-modifications-variant	xorg-x11-proto-devel-2025.1-2.fc44.src.rpm
+xorg-x11-server-Xwayland-24.1.14-1.fc44.x86_64	MIT	xorg-x11-server-Xwayland-24.1.14-1.fc44.src.rpm
+xprop-1.2.8-5.fc44.x86_64	MIT	xprop-1.2.8-5.fc44.src.rpm
+xvidcore-1.3.7-19.fc44.x86_64	GPL-2.0-or-later	xvidcore-1.3.7-19.fc44.src.rpm
+xxhash-libs-0.8.4-1.fc44.x86_64	BSD-2-Clause	xxhash-0.8.4-1.fc44.src.rpm
+xz-5.8.2-2.fc44.x86_64	0BSD AND GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain	xz-5.8.2-2.fc44.src.rpm
+xz-devel-5.8.2-2.fc44.x86_64	0BSD	xz-5.8.2-2.fc44.src.rpm
+xz-libs-5.8.2-2.fc44.x86_64	0BSD	xz-5.8.2-2.fc44.src.rpm
+zbar-devel-0.23.95-1.fc44.x86_64	LGPL-2.1-or-later	zbar-0.23.95-1.fc44.src.rpm
+zbar-libs-0.23.95-1.fc44.x86_64	LGPL-2.1-or-later	zbar-0.23.95-1.fc44.src.rpm
+zchunk-libs-1.5.4-1.fc44.x86_64	BSD-2-Clause AND MIT	zchunk-1.5.4-1.fc44.src.rpm
+zeromq-4.3.5-22.fc43.x86_64	MPL-2.0 AND BSD-3-Clause AND MIT	zeromq-4.3.5-22.fc43.src.rpm
+zlib-ng-compat-2.3.3-3.fc44.x86_64	Zlib	zlib-ng-2.3.3-3.fc44.src.rpm
+zlib-ng-compat-devel-2.3.3-3.fc44.x86_64	Zlib	zlib-ng-2.3.3-3.fc44.src.rpm
+zstd-1.5.7-5.fc44.x86_64	BSD-3-Clause OR GPL-2.0-only	zstd-1.5.7-5.fc44.src.rpm
+zvbi-0.2.44-3.fc44.x86_64	GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause AND MIT	zvbi-0.2.44-3.fc44.src.rpm
+zxing-cpp-2.2.1-6.fc44.x86_64	Apache-2.0 AND MIT	zxing-cpp-2.2.1-6.fc44.src.rpm
+zxing-cpp-devel-2.2.1-6.fc44.x86_64	Apache-2.0 AND MIT	zxing-cpp-2.2.1-6.fc44.src.rpm
