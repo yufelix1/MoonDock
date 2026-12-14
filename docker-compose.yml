@@ -1,13 +1,12 @@
 services:
   wolf:
-    image: yufelix1/moondock-wolf:latest
+    image: yufelix1/moondock-wolf:${MOONDOCK_VERSION:-latest}
     container_name: moondock-wolf
     restart: unless-stopped
     network_mode: host
     environment:
       - WOLF_DEFAULT_RUN_UID=${WOLF_DEFAULT_RUN_UID:-1000}
       - WOLF_DEFAULT_RUN_GID=${WOLF_DEFAULT_RUN_GID:-1001}
-      - MOONDOCK_RUNTIME_IMAGE=yufelix1/moondock-runtime:latest
       - XDG_RUNTIME_DIR=/tmp/sockets
       - HOST_APPS_STATE_FOLDER=${MOONDOCK_WOLF_CFG}
     volumes:
