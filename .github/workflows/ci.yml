@@ -5,18 +5,21 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_call:
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  test:
-    name: Syntax & Unit Tests
+  lint:
+    name: Lint, Shell & Config Validation
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,11 +29,72 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Check Python syntax
-        run: python3 -m compileall -q src tests
+      - name: Lint Python with Ruff
+        uses: astral-sh/ruff-action@v3
+        with:
+          args: check src tests
 
-      - name: Check shell scripts syntax
-        run: bash -n scripts/runtime/*.sh scripts/wolf/*.sh
+      - name: Check shell script syntax and ShellCheck
+        run: |
+          sh -n scripts/wolf/*.sh
+          bash -n scripts/runtime/*.sh
+          shellcheck -e SC1091 scripts/runtime/*.sh scripts/wolf/*.sh
+
+      - name: Validate JSON and TOML config files
+        run: |
+          python3 - <<'PY'
+          import json
+          import tomllib
+          from pathlib import Path
+
+          downloads = json.loads(Path("config/downloads.json").read_text(encoding="utf-8"))
+          assert isinstance(downloads, dict) and downloads, "downloads.json must be a non-empty object"
+          for name, info in downloads.items():
+              assert isinstance(info, dict), f"{name} must be an object"
+              assert info.get("url"), f"{name} missing url"
+              assert any(k in info for k in ("sha256", "file_sha256", "tree_sha256")), (
+                  f"{name} missing checksum"
+              )
+
+          gstreamer = tomllib.loads(Path("config/wolf/gstreamer.toml").read_text(encoding="utf-8"))
+          assert "gstreamer" in gstreamer, "gstreamer.toml missing [gstreamer] table"
+
+          profile_raw = Path("config/wolf/profile.toml").read_text(encoding="utf-8")
+          profile_rendered = (
+              profile_raw
+              .replace("@RUNTIME_IMAGE@", "yufelix1/moondock-runtime:latest")
+              .replace("@MOUNTS@", "[]")
+          )
+          profile = tomllib.loads(profile_rendered)
+          assert profile.get("profiles"), "profile.toml missing [[profiles]]"
+
+          pyproject = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))
+          assert pyproject.get("project", {}).get("name") == "moondock"
+          print("All config files validated successfully.")
+          PY
+
+      - name: Validate docker-compose.yml
+        run: docker compose --env-file .env.example config -q
+
+  test:
+    name: Unit Tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Check Python bytecode compilation
+        run: python3 -m compileall -q src tests
 
       - name: Run unit tests
         env:

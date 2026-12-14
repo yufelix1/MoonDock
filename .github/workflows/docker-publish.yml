@@ -2,22 +2,12 @@ name: Build and Push Docker Images
 
 on:
   push:
-    branches: [main]
-    tags: ["v*"]
-  pull_request:
-    branches: [main]
-    paths:
-      - "docker/**"
-      - ".dockerignore"
-      - "src/**"
-      - "config/**"
-      - "scripts/**"
-      - "pyproject.toml"
-      - ".github/workflows/docker-publish.yml"
+    tags:
+      - "v*"
   workflow_dispatch:
     inputs:
       target:
-        description: "Which image(s) to build"
+        description: "Image(s) to build"
         type: choice
         default: all
         options:
@@ -28,8 +18,16 @@ on:
         description: "Push built image(s) to Docker Hub"
         type: boolean
         default: true
+      tag:
+        description: "Custom tag for manual builds (blank = latest on branch, or semver on v* tag)"
+        type: string
+        default: ""
+      runtime_tag:
+        description: "Override runtime image tag embedded in Wolf (blank = match built tag or latest)"
+        type: string
+        default: ""
       allow_rolling_cores:
-        description: "Allow updated rolling Libretro nightly cores when upstream changes"
+        description: "Allow updated rolling Libretro nightly cores when upstream checksum changes"
         type: boolean
         default: true
 
@@ -38,7 +36,7 @@ permissions:
 
 concurrency:
   group: docker-publish-${{ github.ref }}
-  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+  cancel-in-progress: false
 
 env:
   RUNTIME_IMAGE_REPO: yufelix1/moondock-runtime
@@ -46,73 +44,135 @@ env:
   PLATFORMS: linux/amd64
 
 jobs:
-  test:
-    name: Verify Code & Tests Before Build
+  ci:
+    name: Run CI Checks
+    uses: ./.github/workflows/ci.yml
+
+  plan:
+    name: Resolve Build Plan
+    needs: ci
     runs-on: ubuntu-latest
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Syntax & unit tests
-        env:
-          PYTHONPATH: src
-        run: |
-          python3 -m compileall -q src tests
-          bash -n scripts/runtime/*.sh scripts/wolf/*.sh
-          python3 -m unittest discover -s tests -v
-
-  build-runtime:
-    name: Build & Push yufelix1/moondock-runtime
-    needs: test
-    if: github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'runtime'
-    runs-on: ubuntu-latest
+    timeout-minutes: 5
     outputs:
+      should_push: ${{ steps.resolve.outputs.should_push }}
+      build_runtime: ${{ steps.resolve.outputs.build_runtime }}
+      build_wolf: ${{ steps.resolve.outputs.build_wolf }}
+      custom_tag: ${{ steps.resolve.outputs.custom_tag }}
       runtime_ref: ${{ steps.resolve.outputs.runtime_ref }}
+      allow_rolling_cores: ${{ steps.resolve.outputs.allow_rolling_cores }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Determine push mode and runtime tag
+      - name: Resolve build parameters and validate inputs
         id: resolve
         env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_TARGET: ${{ inputs.target }}
+          INPUT_PUSH: ${{ inputs.push }}
+          INPUT_TAG: ${{ inputs.tag }}
+          INPUT_RUNTIME_TAG: ${{ inputs.runtime_tag }}
+          INPUT_ALLOW_ROLLING: ${{ inputs.allow_rolling_cores }}
           DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
         run: |
+          set -euo pipefail
+
+          validate_tag() {
+            local value="$1"
+            local label="$2"
+            if [[ ! "$value" =~ ^[A-Za-z0-9_][A-Za-z0-9_.-]{0,127}$ ]]; then
+              echo "::error::Invalid ${label}: '${value}'"
+              exit 1
+            fi
+          }
+
+          TARGET="all"
           SHOULD_PUSH="true"
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            SHOULD_PUSH="false"
-          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.push }}" != "true" ]; then
-            SHOULD_PUSH="false"
+          CUSTOM_TAG=""
+          RUNTIME_TAG=""
+          ALLOW_ROLLING="1"
+
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            TARGET="${INPUT_TARGET:-all}"
+            if [[ "$INPUT_PUSH" != "true" ]]; then
+              SHOULD_PUSH="false"
+            fi
+            CUSTOM_TAG="${INPUT_TAG}"
+            RUNTIME_TAG="${INPUT_RUNTIME_TAG}"
+            if [[ "$INPUT_ALLOW_ROLLING" != "true" ]]; then
+              ALLOW_ROLLING="0"
+            fi
           fi
 
-          if [ "$SHOULD_PUSH" = "true" ] && [ -z "$DOCKERHUB_TOKEN" ]; then
+          if [[ -n "$CUSTOM_TAG" ]]; then
+            validate_tag "$CUSTOM_TAG" "tag"
+          fi
+          if [[ -n "$RUNTIME_TAG" ]]; then
+            validate_tag "$RUNTIME_TAG" "runtime_tag"
+          fi
+
+          if [[ "$SHOULD_PUSH" == "true" && -z "$DOCKERHUB_TOKEN" ]]; then
             echo "::error::Missing DOCKERHUB_TOKEN secret. Configure it in Settings -> Secrets and variables -> Actions."
             exit 1
           fi
 
-          if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
-            RUNTIME_TAG="${GITHUB_REF#refs/tags/v}"
-          else
-            RUNTIME_TAG="latest"
+          BUILD_RUNTIME="false"
+          BUILD_WOLF="false"
+          if [[ "$TARGET" == "all" || "$TARGET" == "runtime" ]]; then
+            BUILD_RUNTIME="true"
+          fi
+          if [[ "$TARGET" == "all" || "$TARGET" == "wolf" ]]; then
+            BUILD_WOLF="true"
           fi
 
-          echo "should_push=${SHOULD_PUSH}" >> "$GITHUB_OUTPUT"
-          echo "runtime_ref=${RUNTIME_IMAGE_REPO}:${RUNTIME_TAG}" >> "$GITHUB_OUTPUT"
+          if [[ -n "$RUNTIME_TAG" ]]; then
+            RESOLVED_RUNTIME_TAG="$RUNTIME_TAG"
+          elif [[ -n "$CUSTOM_TAG" ]]; then
+            RESOLVED_RUNTIME_TAG="$CUSTOM_TAG"
+          elif [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
+            RESOLVED_RUNTIME_TAG="${GITHUB_REF#refs/tags/v}"
+          else
+            RESOLVED_RUNTIME_TAG="latest"
+          fi
+
+          {
+            echo "should_push=${SHOULD_PUSH}"
+            echo "build_runtime=${BUILD_RUNTIME}"
+            echo "build_wolf=${BUILD_WOLF}"
+            echo "custom_tag=${CUSTOM_TAG}"
+            echo "runtime_ref=${RUNTIME_IMAGE_REPO}:${RESOLVED_RUNTIME_TAG}"
+            echo "allow_rolling_cores=${ALLOW_ROLLING}"
+          } >> "$GITHUB_OUTPUT"
+
+          {
+            echo "### Build Plan"
+            echo "- **Push to Docker Hub**: \`${SHOULD_PUSH}\`"
+            echo "- **Build runtime**: \`${BUILD_RUNTIME}\` (ALLOW_ROLLING_CORES=\`${ALLOW_ROLLING}\`)"
+            echo "- **Build wolf**: \`${BUILD_WOLF}\` (RUNTIME_IMAGE=\`${RUNTIME_IMAGE_REPO}:${RESOLVED_RUNTIME_TAG}\`)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  build-runtime:
+    name: Build yufelix1/moondock-runtime
+    needs: [ci, plan]
+    if: needs.plan.outputs.build_runtime == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Free up runner disk space
         run: |
-          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /opt/hostedtoolcache/CodeQL
+          sudo rm -rf \
+            /usr/share/dotnet \
+            /opt/ghc \
+            /usr/local/lib/android \
+            /opt/hostedtoolcache/CodeQL \
+            /usr/local/share/boost
           df -h
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
       - name: Log in to Docker Hub
-        if: steps.resolve.outputs.should_push == 'true'
+        if: needs.plan.outputs.should_push == 'true'
         uses: docker/login-action@v3
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME || 'yufelix1' }}
@@ -123,75 +183,66 @@ jobs:
         uses: docker/metadata-action@v5
         with:
           images: ${{ env.RUNTIME_IMAGE_REPO }}
+          flavor: |
+            latest=auto
           tags: |
-            type=ref,event=branch
-            type=ref,event=pr
-            type=semver,pattern={{version}}
-            type=semver,pattern={{major}}.{{minor}}
+            type=semver,pattern={{version}},enable=${{ needs.plan.outputs.custom_tag == '' }}
+            type=semver,pattern={{major}}.{{minor}},enable=${{ needs.plan.outputs.custom_tag == '' }}
+            type=raw,value=${{ needs.plan.outputs.custom_tag || 'unused' }},enable=${{ needs.plan.outputs.custom_tag != '' }}
+            type=raw,value=latest,enable=${{ github.event_name == 'workflow_dispatch' && needs.plan.outputs.custom_tag == '' && !startsWith(github.ref, 'refs/tags/') }}
             type=sha,prefix=sha-
-            type=raw,value=latest,enable={{is_default_branch}}
 
       - name: Build and push runtime image
+        id: build
         uses: docker/build-push-action@v6
         with:
           context: .
           file: docker/Dockerfile.runtime
           platforms: ${{ env.PLATFORMS }}
-          push: ${{ steps.resolve.outputs.should_push == 'true' }}
+          push: ${{ needs.plan.outputs.should_push == 'true' }}
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           build-args: |
-            ALLOW_ROLLING_CORES=${{ github.event_name != 'workflow_dispatch' || inputs.allow_rolling_cores }}
+            ALLOW_ROLLING_CORES=${{ needs.plan.outputs.allow_rolling_cores }}
           cache-from: type=gha,scope=runtime
-          cache-to: type=gha,scope=runtime,mode=max
+          cache-to: type=gha,scope=runtime,mode=min
+
+      - name: Write runtime summary
+        env:
+          IMAGE_TAGS: ${{ steps.meta.outputs.tags }}
+          IMAGE_DIGEST: ${{ steps.build.outputs.digest }}
+          PUSHED: ${{ needs.plan.outputs.should_push }}
+        run: |
+          {
+            echo "### Runtime Image"
+            echo "- **Pushed**: \`${PUSHED}\`"
+            echo "- **Digest**: \`${IMAGE_DIGEST:-n/a}\`"
+            echo "- **Tags**:"
+            while IFS= read -r tag; do
+              [[ -n "$tag" ]] && echo "  - \`${tag}\`"
+            done <<< "$IMAGE_TAGS"
+          } >> "$GITHUB_STEP_SUMMARY"
 
   build-wolf:
-    name: Build & Push yufelix1/moondock-wolf
-    needs: [test, build-runtime]
+    name: Build yufelix1/moondock-wolf
+    needs: [ci, plan, build-runtime]
     if: >-
       always() &&
-      needs.test.result == 'success' &&
+      needs.ci.result == 'success' &&
+      needs.plan.result == 'success' &&
       (needs.build-runtime.result == 'success' || needs.build-runtime.result == 'skipped') &&
-      (github.event_name != 'workflow_dispatch' || inputs.target == 'all' || inputs.target == 'wolf')
+      needs.plan.outputs.build_wolf == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Determine push mode and matching runtime image
-        id: resolve
-        env:
-          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
-          BUILT_RUNTIME_REF: ${{ needs.build-runtime.outputs.runtime_ref }}
-        run: |
-          SHOULD_PUSH="true"
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            SHOULD_PUSH="false"
-          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.push }}" != "true" ]; then
-            SHOULD_PUSH="false"
-          fi
-
-          if [ "$SHOULD_PUSH" = "true" ] && [ -z "$DOCKERHUB_TOKEN" ]; then
-            echo "::error::Missing DOCKERHUB_TOKEN secret. Configure it in Settings -> Secrets and variables -> Actions."
-            exit 1
-          fi
-
-          if [ -n "$BUILT_RUNTIME_REF" ]; then
-            RUNTIME_REF="$BUILT_RUNTIME_REF"
-          elif [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
-            RUNTIME_REF="${RUNTIME_IMAGE_REPO}:${GITHUB_REF#refs/tags/v}"
-          else
-            RUNTIME_REF="${RUNTIME_IMAGE_REPO}:latest"
-          fi
-
-          echo "should_push=${SHOULD_PUSH}" >> "$GITHUB_OUTPUT"
-          echo "runtime_ref=${RUNTIME_REF}" >> "$GITHUB_OUTPUT"
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
       - name: Log in to Docker Hub
-        if: steps.resolve.outputs.should_push == 'true'
+        if: needs.plan.outputs.should_push == 'true'
         uses: docker/login-action@v3
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME || 'yufelix1' }}
@@ -202,24 +253,44 @@ jobs:
         uses: docker/metadata-action@v5
         with:
           images: ${{ env.WOLF_IMAGE_REPO }}
+          flavor: |
+            latest=auto
           tags: |
-            type=ref,event=branch
-            type=ref,event=pr
-            type=semver,pattern={{version}}
-            type=semver,pattern={{major}}.{{minor}}
+            type=semver,pattern={{version}},enable=${{ needs.plan.outputs.custom_tag == '' }}
+            type=semver,pattern={{major}}.{{minor}},enable=${{ needs.plan.outputs.custom_tag == '' }}
+            type=raw,value=${{ needs.plan.outputs.custom_tag || 'unused' }},enable=${{ needs.plan.outputs.custom_tag != '' }}
+            type=raw,value=latest,enable=${{ github.event_name == 'workflow_dispatch' && needs.plan.outputs.custom_tag == '' && !startsWith(github.ref, 'refs/tags/') }}
             type=sha,prefix=sha-
-            type=raw,value=latest,enable={{is_default_branch}}
 
       - name: Build and push wolf image
+        id: build
         uses: docker/build-push-action@v6
         with:
           context: .
           file: docker/Dockerfile.wolf
           platforms: ${{ env.PLATFORMS }}
-          push: ${{ steps.resolve.outputs.should_push == 'true' }}
+          push: ${{ needs.plan.outputs.should_push == 'true' }}
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           build-args: |
-            RUNTIME_IMAGE=${{ steps.resolve.outputs.runtime_ref }}
+            RUNTIME_IMAGE=${{ needs.plan.outputs.runtime_ref }}
           cache-from: type=gha,scope=wolf
           cache-to: type=gha,scope=wolf,mode=max
+
+      - name: Write wolf summary
+        env:
+          IMAGE_TAGS: ${{ steps.meta.outputs.tags }}
+          IMAGE_DIGEST: ${{ steps.build.outputs.digest }}
+          RUNTIME_REF: ${{ needs.plan.outputs.runtime_ref }}
+          PUSHED: ${{ needs.plan.outputs.should_push }}
+        run: |
+          {
+            echo "### Wolf Image"
+            echo "- **Pushed**: \`${PUSHED}\`"
+            echo "- **Embedded RUNTIME_IMAGE**: \`${RUNTIME_REF}\`"
+            echo "- **Digest**: \`${IMAGE_DIGEST:-n/a}\`"
+            echo "- **Tags**:"
+            while IFS= read -r tag; do
+              [[ -n "$tag" ]] && echo "  - \`${tag}\`"
+            done <<< "$IMAGE_TAGS"
+          } >> "$GITHUB_STEP_SUMMARY"
