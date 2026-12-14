@@ -1,6 +1,6 @@
 services:
   wolf:
-    image: yufelix1/moondock-wolf:${MOONDOCK_VERSION:-latest}
+    image: yufelix1/moondock-wolf:latest
     container_name: moondock-wolf
     restart: unless-stopped
     network_mode: host

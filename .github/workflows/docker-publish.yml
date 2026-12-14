@@ -19,7 +19,7 @@ on:
         type: boolean
         default: true
       tag:
-        description: "Custom tag for manual builds (blank = latest on branch, or semver on v* tag)"
+        description: "Custom tag for manual builds (also tags latest; blank = latest on branch, or semver on v* tag)"
         type: string
         default: ""
       runtime_tag:
@@ -189,8 +189,7 @@ jobs:
             type=semver,pattern={{version}},enable=${{ needs.plan.outputs.custom_tag == '' }}
             type=semver,pattern={{major}}.{{minor}},enable=${{ needs.plan.outputs.custom_tag == '' }}
             type=raw,value=${{ needs.plan.outputs.custom_tag || 'unused' }},enable=${{ needs.plan.outputs.custom_tag != '' }}
-            type=raw,value=latest,enable=${{ github.event_name == 'workflow_dispatch' && needs.plan.outputs.custom_tag == '' && !startsWith(github.ref, 'refs/tags/') }}
-            type=sha,prefix=sha-
+            type=raw,value=latest,enable=${{ github.event_name == 'workflow_dispatch' && needs.plan.outputs.custom_tag != 'latest' && (needs.plan.outputs.custom_tag != '' || !startsWith(github.ref, 'refs/tags/')) }}
 
       - name: Build and push runtime image
         id: build
@@ -259,8 +258,7 @@ jobs:
             type=semver,pattern={{version}},enable=${{ needs.plan.outputs.custom_tag == '' }}
             type=semver,pattern={{major}}.{{minor}},enable=${{ needs.plan.outputs.custom_tag == '' }}
             type=raw,value=${{ needs.plan.outputs.custom_tag || 'unused' }},enable=${{ needs.plan.outputs.custom_tag != '' }}
-            type=raw,value=latest,enable=${{ github.event_name == 'workflow_dispatch' && needs.plan.outputs.custom_tag == '' && !startsWith(github.ref, 'refs/tags/') }}
-            type=sha,prefix=sha-
+            type=raw,value=latest,enable=${{ github.event_name == 'workflow_dispatch' && needs.plan.outputs.custom_tag != 'latest' && (needs.plan.outputs.custom_tag != '' || !startsWith(github.ref, 'refs/tags/')) }}
 
       - name: Build and push wolf image
         id: build

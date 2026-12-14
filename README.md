@@ -27,7 +27,7 @@ docker compose up -d
 
 ## 升级
 
-修改 `.env` 中的 `MOONDOCK_VERSION`（或保持 `latest`）后执行 `docker compose pull && docker compose up -d`。Wolf 启动时会把 `config.toml` 中的 MoonDock 应用与 `[gstreamer]` 编码设置同步为新版模板，已配对的客户端与其他应用会保留，旧文件备份为 `config.toml.bak`。如果手动修改过 `[gstreamer]`，可设置环境变量 `MOONDOCK_SYNC_GSTREAMER=0` 保留。
+执行 `docker compose pull && docker compose up -d` 即可升级。Wolf 启动时会把 `config.toml` 中的 MoonDock 应用与 `[gstreamer]` 编码设置同步为新版模板，已配对的客户端与其他应用会保留，旧文件备份为 `config.toml.bak`。如果手动修改过 `[gstreamer]`，可设置环境变量 `MOONDOCK_SYNC_GSTREAMER=0` 保留。
 
 ## 目录说明
 
