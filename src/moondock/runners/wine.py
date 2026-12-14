@@ -1,18 +1,18 @@
 """Unified Windows & Galgame Wine runner with locale, CJK font, DLL hook, and gamescope support."""
 from __future__ import annotations
 
-from collections.abc import Callable
 import hashlib
 import json
 import locale
 import ntpath
 import os
-from pathlib import Path
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
+from collections.abc import Callable
+from pathlib import Path
 
 from moondock.config import MoonDockPaths
 from moondock.runners.controls import watch_game
@@ -297,7 +297,9 @@ def build_dll_overrides(
     return ";".join(f"{name}={mode}" for name, mode in sorted(overrides.items()))
 
 
-def _find_cjk_fonts(font_roots: tuple[Path, ...] = (Path("/usr/share/fonts"),)) -> tuple[Path | None, Path | None]:
+def _find_cjk_fonts(
+    font_roots: tuple[Path, ...] = (Path("/usr/share/fonts"),),
+) -> tuple[Path | None, Path | None]:
     sans: Path | None = None
     serif: Path | None = None
     for root in font_roots:
@@ -338,7 +340,9 @@ def build_font_reg(locale_name: str, sans_file: Path | None, serif_file: Path | 
         lines.append("")
 
     if sans_file:
-        lines.append("[HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink]")
+        lines.append(
+            "[HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows NT\\CurrentVersion\\FontLink\\SystemLink]"
+        )
         entry = f"{sans_file.name},{sans_family}"
         hex_str = ",".join(f"{b:02x}" for b in (entry + "\0\0").encode("utf-16le"))
         for base in SYSTEM_LINK_BASES:
@@ -542,7 +546,11 @@ def launch_wine_game(
 
 def _launch_marker(marker: Path, *, root: Path, is_galgame: bool, paths: MoonDockPaths | None = None) -> int:
     resolved_root = root.resolve()
-    target = Path(marker.read_text(encoding="utf-8").strip()).resolve(strict=True)
+    try:
+        target = Path(marker.read_text(encoding="utf-8").strip()).resolve(strict=True)
+    except OSError as exc:
+        print(f"Game file is missing; rescan the library: {exc}", file=sys.stderr)
+        return 1
     if not target.is_relative_to(resolved_root) or not target.is_file():
         print(f"Target {target} is outside {resolved_root}", file=sys.stderr)
         return 2

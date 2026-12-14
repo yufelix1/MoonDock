@@ -2,8 +2,9 @@
 from __future__ import annotations
 
 import hashlib
-from pathlib import Path
 import re
+import sys
+from pathlib import Path
 
 from moondock.catalog.cover_art import ensure_cached_cover
 from moondock.catalog.discovery import display_title, is_switch_addon
@@ -71,7 +72,13 @@ def scan_roms(paths: MoonDockPaths | None = None) -> list[Path]:
                 if not rom.is_file() or rom.suffix.lower() not in ext_set:
                     continue
                 rel = rom.relative_to(paths.roms)
-                if any(part.startswith(".") or clean_text(part) != part for part in rel.parts):
+                if any(part.startswith(".") for part in rel.parts):
+                    continue
+                if any(clean_text(part) != part for part in rel.parts):
+                    print(
+                        f"Skipping {rel}: remove line breaks and leading/trailing spaces from its path",
+                        file=sys.stderr,
+                    )
                     continue
                 resolved = rom.resolve()
                 if not resolved.is_relative_to(resolved_rom_root):
@@ -115,7 +122,8 @@ def scan_roms(paths: MoonDockPaths | None = None) -> list[Path]:
 
                 desc = sidecar_file(paths, rom, rel, (".txt",))
                 if desc:
-                    rows.append("description: " + clean_text(desc.read_text(encoding="utf-8-sig", errors="replace")))
+                    text = desc.read_text(encoding="utf-8-sig", errors="replace")
+                    rows.append("description: " + clean_text(text))
                 preview = sidecar_file(paths, rom, rel, VIDEO_EXTS)
                 if preview:
                     rows.append(f"assets.video: {preview}")

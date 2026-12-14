@@ -3,10 +3,12 @@ from __future__ import annotations
 
 import hashlib
 import os
-from pathlib import Path
+import struct
 import subprocess
 import sys
 import tempfile
+import zlib
+from pathlib import Path
 
 from moondock.config import PLATFORM_MAP, MoonDockPaths
 from moondock.runners.controls import launch_retroarch
@@ -66,7 +68,7 @@ def play_rom_entry(platform: str, marker: Path, *, paths: MoonDockPaths | None =
     if platform == "Switch":
         keys = paths.home / ".local/share/eden/keys/prod.keys"
         if not keys.is_file():
-            _show_message("请将自己设备导出的 prod.keys 放入项目 state/library/BIOS/Switch/keys。")
+            _show_message("请将自己设备导出的 prod.keys 放入 library/BIOS/Switch/keys/。")
             return 1
         env = dict(
             os.environ,
@@ -93,7 +95,11 @@ def play_rom_entry(platform: str, marker: Path, *, paths: MoonDockPaths | None =
 
     if platform == "Wii" and rom.suffix.lower() == ".gcz":
         game_id = hashlib.sha256(str(rom).encode()).hexdigest()[:20]
-        game = prepare_gcz(rom, paths.prepared / "wii", game_id) or rom
+        try:
+            game = prepare_gcz(rom, paths.prepared / "wii", game_id) or rom
+        except (ValueError, OSError, struct.error, zlib.error) as exc:
+            _show_message(f"这份 Wii GCZ 文件无法读取。{exc}")
+            return 1
 
     core, lib = resolve_core(platform, paths=paths)
     if not lib.is_file():
