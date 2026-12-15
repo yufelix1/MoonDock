@@ -5,22 +5,24 @@ services:
     restart: unless-stopped
     network_mode: host
     environment:
-      - WOLF_DEFAULT_RUN_UID=${WOLF_DEFAULT_RUN_UID:-1000}
-      - WOLF_DEFAULT_RUN_GID=${WOLF_DEFAULT_RUN_GID:-1001}
+      - WOLF_RENDER_NODE=${WOLF_RENDER_NODE:-/dev/dri/renderD128}
+      - WOLF_DEFAULT_RUN_UID=1000
+      - WOLF_DEFAULT_RUN_GID=1001
       - XDG_RUNTIME_DIR=/tmp/sockets
-      - HOST_APPS_STATE_FOLDER=${MOONDOCK_WOLF_CFG}
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:rw
+      - /dev:/dev
+      - /run/udev:/run/udev
       - ${MOONDOCK_WOLF_CFG}:/etc/wolf:rw
+      - ${MOONDOCK_SOCKETS}:/tmp/sockets:rw
       - ${MOONDOCK_LIBRARY}:/moondock/library:rw
       - ${MOONDOCK_ROMS}:/moondock/roms:ro
       - ${MOONDOCK_SAVES}:/moondock/saves:rw
       - ${MOONDOCK_CHEATS}:/moondock/cheats:rw
       - ${MOONDOCK_COVERS}:/moondock/covers:rw
-      - /dev/shm:/dev/shm:rw
-      - /run/udev:/run/udev:ro
     devices:
-      - /dev/dri:/dev/dri
-      - /dev/uinput:/dev/uinput
+      - /dev/dri
+      - /dev/uinput
+      - /dev/uhid
     device_cgroup_rules:
       - "c 13:* rmw"

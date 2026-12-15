@@ -13,6 +13,8 @@ LABEL org.opencontainers.image.title="MoonDock Runtime" \
 
 USER root
 
+# Fedora 45 moved to OpenSSL 4 (libssl.so.4), but Pegasus links libssl.so.3: openssl3-libs
+# provides it. The ldd check fails the build if Pegasus still misses a shared library.
 RUN set -eux; \
     DNF=$(command -v dnf5 || command -v dnf); \
     FEDORA_VER=$(rpm -E %fedora); \
@@ -37,6 +39,7 @@ RUN set -eux; \
         libretro-mgba \
         libretro-pcsx-rearmed \
         lutris \
+        openssl3-libs \
         python3-evdev \
         python3-i3ipc \
         python3-pillow \
@@ -47,7 +50,8 @@ RUN set -eux; \
         wine-dxvk \
         wine-mono \
         zenity; \
-    "$DNF" clean all
+    "$DNF" clean all; \
+    if ldd "$(command -v pegasus-fe)" | grep 'not found'; then exit 1; fi
 
 COPY src/ /opt/moondock/src/
 COPY config/retroarch/ config/downloads.json /opt/moondock/config/
